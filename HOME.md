@@ -1,1 +1,16 @@
-Bienvenido a nuestra página principal (Grupo BC.05)
+# Bienvenido a nuestra página principal (Grupo BC.05)
+
+## INTEGRANTES DEL GRUPO
+* Alejandro Gutierrez Romero-Salazar
+* Jesús García-Peñuela Molina-Prados
+* Jose Francisco Gómez-Calcerrada Álvarez
+* Marcos Isabel Lumbreras
+* Alejandro Galán Moreno
+* Miguel Gómez Gómez-Lobo
+
+## TECNOLOGÍAS A UTILIZAR
+* Visual Paradigm
+* Maven
+* Eclipse IDE
+
+## INFORMACIÓN ADICIONAL
