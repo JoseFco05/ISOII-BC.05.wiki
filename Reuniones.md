@@ -23,7 +23,10 @@ Con esto finalizamos el primer punto del día a las 09:54 del día 14 de Octubre
 
 ## 2º Establecer requisitos funcionales.
 En la reunión nos dividimos en 3 grupos de 2 personas cada uno, asignando a cada sub equipo una parte del enunciado propuesto, de tal forma que cada equipo debía analizar cada punto del enunciado y establecer cada requisito funcional que se encontrase en esa parte asignada. A los 15 minutos volvimos a reunirnos y a exponer todos los requisitos recogidos con los demás componentes del grupo.
-Hicimos una lista definitiva y fuimos revisando uno a uno entre todos para que esta captación de requisitos sea muy cercana al resultado final. Con todo ello, estos son los requisitos funcionales que recogimos.
+Hicimos una lista definitiva y fuimos revisando uno a uno entre todos para que esta captación de requisitos sea muy cercana al resultado final. Con todo ello, estos son los requisitos funcionales que recogimos:
+[Requisitos Funcionales - Iteración 0](https://github.com/JoseFco05/ISOII-BC.05/wiki/ITERACIÓN-‐-0#captura-de-requisitos-funcionales)
+
+Con esto finalizamos el segundo punto del día a las 10:33 del día 14 de Octubre.
 
 
 
