@@ -48,7 +48,7 @@ Rº7.Valorar un evento, si se ha habilitado. Permite a los asistentes dar su opi
 La prioridad puede variar según el proyecto se desarrolle y las anteriores funcionalidades vayan cobrando vida.
 
 | Caso de Uso | Requisito Funcional |  Iteración  | Prioridad |
-|-------------|---------------------|-------------|-----------|
+|:-----------:|:-------------------:|:-----------:|:---------:|
 |      1      |         Rº1         |   It nºx    |     1     |
 |      2      |         Rº2         |   It nºx    |     3     |
 |      3      |         Rº3         |   It nºx    |     5     |
