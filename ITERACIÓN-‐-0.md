@@ -27,7 +27,7 @@ En el siguiente apartado trataremos la prioridad que deben de tener estos requis
 # Prioridad de Implementación
 Vamos a enumerar los distintos requisitos funcionales y de más prioritarios a menos, de tal forma que el primer requisito será lo primero que se aborde en el desarrollo:
 
-1. Gestionar información sobre eventos (añadir, editar, borrar y mostrar información). > Sin este requisito, no se podría crear ningún evento, lo que lo hace esencial para la funcionalidad básica de la aplicación.
+1. Gestionar información sobre eventos (añadir, editar, borrar y mostrar información). Sin este requisito, no se podría crear ningún evento, lo que lo hace esencial para la funcionalidad básica de la aplicación.
 
 8. Poder asignar los alumnos y profesores a un determinado curso/asignatura. Es crucial para poder relacionar la asistencia y otros datos con cursos y profesores específicos, es decir, todo el tema de gestión de datos.
 
