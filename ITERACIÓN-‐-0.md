@@ -27,23 +27,23 @@ En el siguiente apartado trataremos la prioridad que deben de tener estos requis
 # Prioridad de Implementación
 Vamos a enumerar los distintos requisitos funcionales y de más prioritarios a menos, de tal forma que el primer requisito será lo primero que se aborde en el desarrollo:
 
-Rº1.Gestionar información sobre eventos (añadir, editar, borrar y mostrar información). Sin este requisito, no se podría crear ningún evento, lo que lo hace esencial para la funcionalidad básica de la aplicación.
+RF.1.Gestionar información sobre eventos (añadir, editar, borrar y mostrar información). Sin este requisito, no se podría crear ningún evento, lo que lo hace esencial para la funcionalidad básica de la aplicación.
 
-Rº8.Poder asignar los alumnos y profesores a un determinado curso/asignatura. Es crucial para poder relacionar la asistencia y otros datos con cursos y profesores específicos, es decir, todo el tema de gestión de datos.
+RF.8.Poder asignar los alumnos y profesores a un determinado curso/asignatura. Es crucial para poder relacionar la asistencia y otros datos con cursos y profesores específicos, es decir, todo el tema de gestión de datos.
 
-Rº2.Registrar la asistencia de un miembro de la comunidad a un evento (online y presencial). Este es el núcleo del registro de asistencia por parte de los alumnos.
+RF.2.Registrar la asistencia de un miembro de la comunidad a un evento (online y presencial). Este es el núcleo del registro de asistencia por parte de los alumnos.
 
-Rº6.Planificar la asistencia y el acceso a un evento (o varios). Facilita a los asistentes la organización y asegura que estén informados sobre el evento.
+RF.6.Planificar la asistencia y el acceso a un evento (o varios). Facilita a los asistentes la organización y asegura que estén informados sobre el evento.
 
-Rº3.Generar documento de asistencia con firma digital del docente. Aporta validez y autenticidad al registro de asistencia, generación de documentos formato PDF.
+RF.3.Generar documento de asistencia con firma digital del docente. Aporta validez y autenticidad al registro de asistencia, generación de documentos formato PDF.
 
-Rº9.Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos). Esencial para los gestores para entender y analizar la participación y asistencia.
+RF.9.Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos). Esencial para los gestores para entender y analizar la participación y asistencia.
 
-Rº5.Gestionar información de los eventos y de los alumnos (hay 6 opciones). Aumenta la capacidad de administración y organización
+RF.5.Gestionar información de los eventos y de los alumnos (hay 6 opciones). Aumenta la capacidad de administración y organización
 
-Rº4.Generar y mandar encuestas de calidad sobre el evento. Esto ayudará a mejorar la calidad de los eventos futuros.
+RF.4.Generar y mandar encuestas de calidad sobre el evento. Esto ayudará a mejorar la calidad de los eventos futuros.
 
-Rº7.Valorar un evento, si se ha habilitado. Permite a los asistentes dar su opinión sobre el evento, lo que puede ser útil para los organizadores.
+RF.7.Valorar un evento, si se ha habilitado. Permite a los asistentes dar su opinión sobre el evento, lo que puede ser útil para los organizadores.
 
 La prioridad puede variar según el proyecto se desarrolle y las anteriores funcionalidades vayan cobrando vida.
 
