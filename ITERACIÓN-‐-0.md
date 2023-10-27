@@ -20,3 +20,6 @@ Requisitos necesarios para los gestores de eventos docentes:
 9. Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos).
 
 # Casos de Uso
+Vemos que nuestro problema se basa en un programa cliente-servidor, por tanto haremos 3 aplicaciones, una para los alumnos, otra para los organizadores de eventos docentes y otra para los gestores de estos eventos.
+
+En el siguiente apartado trataremos la prioridad que deben de tener estos requisitos, lo ordenaremos de tal forma que los primeros sean los más complejos o tengan funcionalidades de las que otros requisitos dependan.
