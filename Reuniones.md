@@ -52,7 +52,7 @@ Con esto finalizamos el cuarto y último punto del día a las 11:31 del día 14 
 
 ## Conformidad con la reunión
 
-Reunión realizada de 09:30 a 11:31 de la mañana del Sábado 14 de Octubre, con una duración total de 2 horas y 1 minuto, declaran estar conformes:
+Reunión realizada de 09:30 a 11:31 de la mañana del Sábado 14 de Octubre con modalidad online, y con una duración total de 2 horas y 1 minuto, declaran estar conformes: 
 
 * Alejandro Gutierrez Romero-Salazar
 * Jesús García-Peñuela Molina-Prados
