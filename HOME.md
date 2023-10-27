@@ -1,4 +1,4 @@
-** Bienvenido a nuestra página principal (Grupo BC.05)**
+* Bienvenido a nuestra página principal (Grupo BC.05)*
 
 ## INTEGRANTES DEL GRUPO
 * Alejandro Gutierrez Romero-Salazar
