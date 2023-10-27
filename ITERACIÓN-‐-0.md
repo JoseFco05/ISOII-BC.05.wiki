@@ -59,4 +59,4 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 |      8      |         Rº8         |   It nºx    |     2     |
 |      9      |         Rº9         |   It nºx    |     6     |
 
-#Diagramas de Casos de Uso 
+# Diagramas de Casos de Uso 
