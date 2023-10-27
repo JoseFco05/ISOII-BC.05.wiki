@@ -3,21 +3,21 @@ Para el desarrollo de este proyecto propuesto, vamos a utilizar una metodología
 # Captura de Requisitos Funcionales
 Organizador de eventos docentes:
 
-CDU.1. Gestionar información sobre eventos (añadir, editar, borrar y mostrar información).
-CDU.2. Registrar la asistencia de un miembro de la comunidad a un evento (online y presencial, dando la posibilidad de geolocalizar, generar QR, bluetooth)
-CDU.3. Generar documento de asistencia con firma digital del docente.
-CDU.4. Generar y mandar encuestas de calidad sobre el evento.
-CDU.5. Gestionar información de los eventos y de los alumnos (hay 6 opciones).
+* CDU.1. Gestionar información sobre eventos (añadir, editar, borrar y mostrar información).
+* CDU.2. Registrar la asistencia de un miembro de la comunidad a un evento (online y presencial, dando la posibilidad de geolocalizar, generar QR, bluetooth)
+* CDU.3. Generar documento de asistencia con firma digital del docente.
+* CDU.4. Generar y mandar encuestas de calidad sobre el evento.
+* CDU.5. Gestionar información de los eventos y de los alumnos (hay 6 opciones).
 
 Requisitos necesarios para los asistentes a un evento:
 
-CDU.6. Planificar la asistencia y el acceso a un evento (o varios).
-CDU.7. Valorar un evento, si se ha habilitado.
+* CDU.6. Planificar la asistencia y el acceso a un evento (o varios).
+* CDU.7. Valorar un evento, si se ha habilitado.
 
 Requisitos necesarios para los gestores de eventos docentes:
 
-CDU.8. Poder asignar los alumnos y profesores a un determinado curso/asignatura.
-CDU.9. Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos).
+* CDU.8. Poder asignar los alumnos y profesores a un determinado curso/asignatura.
+* CDU.9. Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos).
 
 # Casos de Uso
 Vemos que nuestro problema se basa en un programa cliente-servidor, por tanto haremos 3 aplicaciones, una para los alumnos, otra para los organizadores de eventos docentes y otra para los gestores de estos eventos.
