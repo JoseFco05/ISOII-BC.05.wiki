@@ -46,3 +46,15 @@ Rº4.Generar y mandar encuestas de calidad sobre el evento. Esto ayudará a mejo
 Rº7.Valorar un evento, si se ha habilitado. Permite a los asistentes dar su opinión sobre el evento, lo que puede ser útil para los organizadores.
 
 La prioridad puede variar según el proyecto se desarrolle y las anteriores funcionalidades vayan cobrando vida.
+
+| Caso de Uso | Requisito Funcional |  Iteración  | Prioridad |
+|-------------|---------------------|-------------|-----------|
+|      1      |         Rº1         |   It nºx    |     1     |
+|      2      |         Rº2         |   It nºx    |     3     |
+|      3      |         Rº3         |   It nºx    |     5     |
+|      4      |         Rº4         |   It nºx    |     8     |
+|      5      |         Rº5         |   It nºx    |     7     |
+|      6      |         Rº6         |   It nºx    |     4     |
+|      7      |         Rº7         |   It nºx    |     9     | 
+|      8      |         Rº8         |   It nºx    |     2     |
+|      9      |         Rº9         |   It nºx    |     6     | 
