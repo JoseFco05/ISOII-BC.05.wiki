@@ -11,12 +11,12 @@ Organizador de eventos docentes:
 
 Requisitos necesarios para los asistentes a un evento:
 
-1. Planificar la asistencia y el acceso a un evento (o varios).
-1. Valorar un evento, si se ha habilitado.
+6. Planificar la asistencia y el acceso a un evento (o varios).
+7. Valorar un evento, si se ha habilitado.
 
 Requisitos necesarios para los gestores de eventos docentes:
 
-1. Poder asignar los alumnos y profesores a un determinado curso/asignatura.
-1. Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos).
+8. Poder asignar los alumnos y profesores a un determinado curso/asignatura.
+9. Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos).
 
 # Casos de Uso
