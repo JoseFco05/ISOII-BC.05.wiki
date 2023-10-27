@@ -3,7 +3,7 @@ Para el desarrollo de este proyecto propuesto, vamos a utilizar una metodología
 # Captura de Requisitos Funcionales
 Organizador de eventos docentes:
 
--Gestionar información sobre eventos (añadir, editar, borrar y mostrar información).
+-Gestionar información sobre eventos (añadir, editar, borrar y mostrar información).\n
 -Registrar la asistencia de un miembro de la comunidad a un evento (online y presencial, dando la posibilidad de geolocalizar, generar QR, bluetooth)
 -Generar documento de asistencia con firma digital del docente.
 -Generar y mandar encuestas de calidad sobre el evento.
