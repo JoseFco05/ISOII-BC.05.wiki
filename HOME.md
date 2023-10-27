@@ -14,8 +14,7 @@
 * Eclipse IDE
 
 ## NOTACIÓN UTILIZADA 
-* Casos de uso: CDU.X.
-* Requisito funcional: RF.X.
-(Siendo X un número)
+* Casos de uso: CDU.x.
+* Requisito funcional: RF.x.
 
 ## INFORMACIÓN ADICIONAL
