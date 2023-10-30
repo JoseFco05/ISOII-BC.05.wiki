@@ -93,7 +93,9 @@ Con esto finalizamos el primer punto del día a las 09:45 del día 21 de Octubre
 En la siguiente parte de la reunión decidimos dividirnos todas las fases (Requisitos, Análisis, Diseño, Implementación y Pruebas), teniendo en cuenta que queremos optimizar el tiempo lo máximo posible, además del rendimiento, nos dividimos cada fase de la siguiente forma:
 
 **Requisitos y análisis:** Jose Francisco Gómez-Calcerrada Álvarez y Miguel Gómez Gómez-Lobo
+
 **Diseño e Implementación:** Marcos Isabel Lumbreras y Alejandro Gutierrez Romero-Salazar
+
 **Pruebas:** Alejandro Galán Moreno y Jesús García-Peñuela Molina-Prados
 
 Con esto finalizamos el segundo punto del día a las 10:25 del día 21 de Octubre.
