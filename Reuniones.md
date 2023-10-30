@@ -70,7 +70,7 @@ Reunión realizada de 09:30 a 11:31 de la mañana del Sábado 14 de Octubre con 
 
 1. Establecer objetivos de la reunión.
 2. División de trabajo en parejas.
-3. Realizar la iteración 0.
+3. Establecer la prioridad de cada requisito funcional/caso de uso y comienzo de la iteración 0.
 4. Finalización y conclusiones de la reunión
 
 ## Asistentes a la reunión:
