@@ -60,3 +60,15 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 |      9      |         Rº9         |   It nºx    |     6     |
 
 # Diagramas de Casos de Uso
+
+## Software Alumno
+![Captura1](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/86ea8550-2154-49c1-bbc5-d1a73fae3e31)
+
+## Software Gestor de Eventos
+![Captura2](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/4673f1a7-a600-41e9-b738-4b7666dbc83f)
+
+## Software Organizador de Eventos
+![Captura3](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/902d1b30-e79b-41fe-bd03-cb48439ad7a3)
+
+## Sistema "Asistencia"
+![Captura4](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/8ff4d487-be37-48cf-bc73-ff3b46a09cbf)
