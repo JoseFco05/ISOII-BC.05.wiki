@@ -185,6 +185,65 @@ Reunión realizada de 09:30 a 11:04 de la mañana del Sábado 04 de Noviembre co
 * Alejandro Galán Moreno
 * Miguel Gómez Gómez-Lobo
 
+# Reunión Nº4 - 06/11/2023 09:30
+
+## Orden del día:
+
+1. Establecer objetivos de la reunión.
+2. Revisión y finalización iteración 0.
+3. Finalización y conclusiones de la reunión
+
+## Asistentes a la reunión:
+
+* Alejandro Gutierrez Romero-Salazar
+* Jesús García-Peñuela Molina-Prados
+* Jose Francisco Gómez-Calcerrada Álvarez
+* Marcos Isabel Lumbreras
+* Alejandro Galán Moreno
+* Miguel Gómez Gómez-Lobo
+
+## 1º Establecer objetivos de la reunión.
+
+Tras reunirse el equipo de manera telemática, establecimos en esta ocasión, un único objetivo. Terminar la planificación de nuestro proyecto, para poder seguir avanzando con él. Se discutió también si avanzar más, pero decidimos convocar otra reunión para el Lunes 6 de Noviembre de 2023 donde se pondrían en conjunto nuevos objetivos y tareas a realizar.
+
+Con esto finalizamos el primer punto del día a las 09:42 del día 04 de Noviembre.
+
+## 2º Finalización de la iteración 0 (Planificación del proyecto).
+
+En la siguiente parte de la reunión decidimos finalizar la planificación de nuestro proyecto, teniendo en cuenta las parejas existentes.
+
+Primero de todo, realizamos una tabla en formato Word donde las filas eran cada recurso humano (Trabajador del proyecto), y las columnas el tiempo destinado en horas a cada fase de esa iteración (Requisitos (R), Análisis (A), Diseño (D), Implementación (I) y Pruebas (T)). Para continuar, en cada cuadro de estas tablas establecimos las horas destinadas a cada fase y recurso que debía realizarlas.
+
+Lo siguiente que hicimos fue calcular el tiempo total de cada iteración en horas, además del coste de éste y la duración en días de trabajo total de cada una de las iteraciones.
+
+Lo último que teníamos que realizar era sumar todos estos valores, para hallar el tiempo total en horas del proyecto, todo su coste y quizás lo más importante, la duración total del proyecto.
+
+Es importante reseñar que utilizamos los siguientes supuestos para realizar nuestra planificación:
+* El coste de requisitos es de 100€/h y el de análisis es de 90€/h.
+* El coste de requisitos es de 100€/h y el de análisis es de 90€/h.
+* El coste de testeo es de 20€/h.
+* La iteración 0 tendría un coste de 1000€ y duraría 1 semana (40h).
+* La iteración n tendrá un coste de 2000€ y una duración de 3 semanas (120h).
+
+Con esto finalizamos el segundo punto del día a las 10:58 del día 04 de Noviembre.
+
+## 3º Finalización y conclusiones de la reunión
+
+Concluimos la reunión tras revisar la tabla completa y que cada participante de ésta no encontrase ningún fallo en ella. Fijamos la reunión del 6 de Noviembre como he dicho antes y finalizamos la llamada.
+
+Con esto finalizamos el cuarto y último punto del día a las 11:04 del día 04 de Noviembre.
+
+## Conformidad con la reunión
+
+Reunión realizada de 09:30 a 11:04 de la mañana del Sábado 04 de Noviembre con modalidad online, y con una duración total de 1 hora y 34 minutos, declaran estar conformes: 
+
+* Alejandro Gutierrez Romero-Salazar
+* Jesús García-Peñuela Molina-Prados
+* Jose Francisco Gómez-Calcerrada Álvarez
+* Marcos Isabel Lumbreras
+* Alejandro Galán Moreno
+* Miguel Gómez Gómez-Lobo
+
 
 
 
