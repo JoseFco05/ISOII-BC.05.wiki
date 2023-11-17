@@ -20,6 +20,7 @@ La clase de IU_Gestor sería la clase que trataría el apartado de la interfaz d
 La clase de Gestionar_evento engloba todos los requisitos nombrados en el apartado anterior relativos a gestionar la información de un evento y la clase Planificar_horario.
 
 Diagrama de análisis:
+![Diagrama _análisis_IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/91663380/f053a0f3-2ede-43d1-8675-1d0f9d5aba0d)
 
 ## Diseño
 ## Implementación
