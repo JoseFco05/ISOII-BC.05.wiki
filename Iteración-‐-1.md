@@ -9,6 +9,18 @@ Para este caso de uso se han captado los siguientes requisitos, los cuales forma
 * Planificar horarios de los eventos.
 
 ## Análisis
+Para la fase de análisis de este caso de uso, hemos contemplado las siguientes clases y usuarios:
+* Organizador_eventos (usuario)
+* IU_Gestor (Clase de tipo interfaz)
+* Gestionar_evento (Clase de tipo control)
+* Planificar_horario (Clase de tipo control)
+* Eventos (Clase de tipo entidad)
+
+La clase de IU_Gestor sería la clase que trataría el apartado de la interfaz de usuario.
+La clase de Gestionar_evento engloba todos los requisitos nombrados en el apartado anterior relativos a gestionar la información de un evento y la clase Planificar_horario.
+
+Diagrama de análisis:
+
 ## Diseño
 ## Implementación
 ## Pruebas
