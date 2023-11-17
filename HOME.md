@@ -9,9 +9,11 @@
 * Miguel Gómez Gómez-Lobo
 
 ## TECNOLOGÍAS A UTILIZAR
+* Java
 * Visual Paradigm
 * Maven
 * Eclipse IDE
+* Git
 
 ## NOTACIÓN UTILIZADA 
 * Casos de uso: CDU.x.
