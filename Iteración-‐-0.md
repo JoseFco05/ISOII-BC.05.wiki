@@ -59,6 +59,8 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 |      8      |         Rº8         |   It nºx    |     2     |
 |      9      |         Rº9         |   It nºx    |     6     |
 
+# Estimación de tiempo 
+
 # Diagramas de Casos de Uso
 
 ## Software Alumno
@@ -72,3 +74,5 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 
 ## Sistema "Asistencia"
 ![Captura4](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/8ff4d487-be37-48cf-bc73-ff3b46a09cbf)
+
+# Planificación realizada
