@@ -1,6 +1,7 @@
 # Iteración 1
 En esta primera iteración se va a desarrollar el CDU.1. Gestionar información sobre eventos.
-## Requisitos
+
+## Requisitos (Miguel y Jose Francisco)
 Para este caso de uso se han captado los siguientes requisitos, los cuales forman parte del mismo grupo funcional:
 * Añadir información sobre los eventos.
 * Editar información sobre los eventos.
@@ -8,7 +9,7 @@ Para este caso de uso se han captado los siguientes requisitos, los cuales forma
 * Mostrar información sobre los eventos.
 * Planificar horarios de los eventos.
 
-## Análisis
+## Análisis (Miguel y Jose Francisco)
 Para la fase de análisis de este caso de uso, hemos contemplado las siguientes clases y usuarios:
 * Organizador_eventos (usuario)
 * IU_Gestor (Clase de tipo interfaz)
@@ -22,6 +23,6 @@ La clase de Gestionar_evento engloba todos los requisitos nombrados en el aparta
 Diagrama de análisis:
 ![Diagrama _análisis_IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/91663380/f053a0f3-2ede-43d1-8675-1d0f9d5aba0d)
 
-## Diseño
-## Implementación
-## Pruebas
+## Diseño (Marcos y Alejandro)
+## Implementación (Marcos y Alejandro)
+## Pruebas (Alejandro y Jesús)
