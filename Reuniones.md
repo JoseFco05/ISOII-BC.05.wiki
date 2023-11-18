@@ -191,7 +191,8 @@ Reunión realizada de 09:30 a 11:04 de la mañana del Sábado 04 de Noviembre co
 
 1. Establecer objetivos de la reunión.
 2. Revisión y finalización iteración 0.
-3. Finalización y conclusiones de la reunión
+3. Comunicar al cliente la planificación de nuestro proyecto y recibir su feedback.
+4. Finalización y conclusiones de la reunión
 
 ## Asistentes a la reunión:
 
@@ -204,38 +205,33 @@ Reunión realizada de 09:30 a 11:04 de la mañana del Sábado 04 de Noviembre co
 
 ## 1º Establecer objetivos de la reunión.
 
-Tras reunirse el equipo de manera telemática, establecimos en esta ocasión, un único objetivo. Terminar la planificación de nuestro proyecto, para poder seguir avanzando con él. Se discutió también si avanzar más, pero decidimos convocar otra reunión para el Lunes 6 de Noviembre de 2023 donde se pondrían en conjunto nuevos objetivos y tareas a realizar.
+Tras reunirse el equipo de manera telemática, intentamos seguir avanzando con nuestro proyecto, estableciendo antes los objetivos que teníamos para el día de hoy. Uno de ellos sería revisar y finalizar la iteración 0, y el otro mandar un email al cliente con la planificación de nuestro proyecto para recibir su feedback.
 
-Con esto finalizamos el primer punto del día a las 09:42 del día 04 de Noviembre.
+Con esto finalizamos el primer punto del día a las 09:35 del día 06 de Noviembre.
 
-## 2º Finalización de la iteración 0 (Planificación del proyecto).
+## 2º Revisión y finalización iteración 0.
 
-En la siguiente parte de la reunión decidimos finalizar la planificación de nuestro proyecto, teniendo en cuenta las parejas existentes.
+En la siguiente parte de la reunión decidimos revisar entre todos nuestra planificación del proyecto ya terminada.
+El capitán del equipo fue punto por punto leyendo y analizando cada parte de la planificación, preguntando al resto del grupo si estaban conformes con lo que teníamos, o si veían posible algún cambio extra a lo hecho. Tras revisar todo el documento, se hicieron cambios de formato que no afectaron en sí al contenido de la planificación, por lo que podemos decir que se quedo relativamente igual. 
 
-Primero de todo, realizamos una tabla en formato Word donde las filas eran cada recurso humano (Trabajador del proyecto), y las columnas el tiempo destinado en horas a cada fase de esa iteración (Requisitos (R), Análisis (A), Diseño (D), Implementación (I) y Pruebas (T)). Para continuar, en cada cuadro de estas tablas establecimos las horas destinadas a cada fase y recurso que debía realizarlas.
+Con esto finalizamos el segundo punto del día a las 10:03 del día 06 de Noviembre.
 
-Lo siguiente que hicimos fue calcular el tiempo total de cada iteración en horas, además del coste de éste y la duración en días de trabajo total de cada una de las iteraciones.
+## 3º Comunicar al cliente la planificación de nuestro proyecto y recibir su feedback
 
-Lo último que teníamos que realizar era sumar todos estos valores, para hallar el tiempo total en horas del proyecto, todo su coste y quizás lo más importante, la duración total del proyecto.
+Tras revisar la planificación, el capitán del equipo mando un email al cliente con un documento donde se explicaba toda ésta, con el fin de recibir su contestación con posibles cambios o mejoras. El capitán mostró un tono profesional y educado en el correo.
 
-Es importante reseñar que utilizamos los siguientes supuestos para realizar nuestra planificación:
-* El coste de requisitos es de 100€/h y el de análisis es de 90€/h.
-* El coste de requisitos es de 100€/h y el de análisis es de 90€/h.
-* El coste de testeo es de 20€/h.
-* La iteración 0 tendría un coste de 1000€ y duraría 1 semana (40h).
-* La iteración n tendrá un coste de 2000€ y una duración de 3 semanas (120h).
+Con esto finalizamos el tercer punto del día a las 10:15 del día 06 de Noviembre.
 
-Con esto finalizamos el segundo punto del día a las 10:58 del día 04 de Noviembre.
 
-## 3º Finalización y conclusiones de la reunión
+## 4º Finalización y conclusiones de la reunión
 
-Concluimos la reunión tras revisar la tabla completa y que cada participante de ésta no encontrase ningún fallo en ella. Fijamos la reunión del 6 de Noviembre como he dicho antes y finalizamos la llamada.
+Tras mandar el correo, acordamos también una reunión próxima donde cada pareja mencionada anteriormente realizaría su parte de la iteración 1, mandando progresivamente al grupo antes cada fase, para que algunos pudieran hacer su tarea, ya que por ejemplo, los chicos de implementación necesitan del análisis y el diseño. Es por todo ello, que acordamos una reunión donde poner en conjunto todo esto y finalizar la iteración 1.
 
-Con esto finalizamos el cuarto y último punto del día a las 11:04 del día 04 de Noviembre.
+Con esto finalizamos el cuarto y último punto del día a las 10:24 del día 04 de Noviembre.
 
 ## Conformidad con la reunión
 
-Reunión realizada de 09:30 a 11:04 de la mañana del Sábado 04 de Noviembre con modalidad online, y con una duración total de 1 hora y 34 minutos, declaran estar conformes: 
+Reunión realizada de 09:30 a 10:24 de la mañana del Lunes 06 de Noviembre con modalidad online, y con una duración total de 54 minutos, declaran estar conformes: 
 
 * Alejandro Gutierrez Romero-Salazar
 * Jesús García-Peñuela Molina-Prados
