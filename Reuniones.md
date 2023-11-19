@@ -306,7 +306,7 @@ En este punto, establecimos una política de cambios para nuestro proyecto. Esta
 
 **4. Documentación:** Cada cambio aprobado debe documentarse adecuadamente.
 
-**5. Control de Versiones: ** Mantener un control de versiones eficaz.
+**5. Control de Versiones:** Mantener un control de versiones eficaz.
 
 **6. Comunicación:** Es vital mantener al cliente informado de estos cambios. Por lo cual cada cambio crítico será notificado a éste.
 
@@ -327,7 +327,9 @@ En la siguiente parte de la reunión decidimos dividirnos todas las fases de la 
 Además establecimos los días donde cada uno de nosotros debería entregar cada fase de la iteración 2:
 
 **Para la parte de requisitos y análisis:** Antes del 12 de Noviembre.
+
 **Para la parte de diseño e implementación:** Antes del 19 de Noviembre.
+
 **Para la parte de testing:** Antes del 20 de Noviembre.
 
 Con esto finalizamos el sexto punto del día a las 13:10 del día 10 de Noviembre.
