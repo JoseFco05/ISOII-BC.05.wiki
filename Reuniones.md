@@ -306,7 +306,7 @@ En este punto, establecimos una política de cambios para nuestro proyecto. Esta
 
 **4. Documentación:** Cada cambio aprobado debe documentarse adecuadamente.
 
-**5. Control de Versiones: **Mantener un control de versiones eficaz.
+**5. Control de Versiones:** Mantener un control de versiones eficaz.
 
 **6. Comunicación:** Es vital mantener al cliente informado de estos cambios. Por lo cual cada cambio crítico será notificado a éste.
 
