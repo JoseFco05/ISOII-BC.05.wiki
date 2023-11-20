@@ -1,7 +1,7 @@
 Para el desarrollo de este proyecto propuesto, vamos a utilizar una metodología de trabajo como es _PUD_(Proceso Unificado de Desarrollo). Por tanto, debemos seguir su esquema para abordar nuestra planificación.
 
 # Captura de Requisitos Funcionales
-[ISS.1](https://github.com/JoseFco05/ISOII-BC.05/issues/1)
+[ISS.0.1](https://github.com/JoseFco05/ISOII-BC.05/issues/1)
 
 Organizador de eventos docentes:
 
@@ -27,6 +27,7 @@ Vemos que nuestro problema se basa en un programa cliente-servidor, por tanto ha
 En el siguiente apartado trataremos la prioridad que deben de tener estos requisitos, lo ordenaremos de tal forma que los primeros sean los más complejos o tengan funcionalidades de las que otros requisitos dependan.
 
 # Prioridad de Implementación
+[ISS.0.2](https://github.com/JoseFco05/ISOII-BC.05/issues/2)
 Vamos a enumerar los distintos requisitos funcionales y de más prioritarios a menos, de tal forma que el primer requisito será lo primero que se aborde en el desarrollo:
 
 RF.1.Gestionar información sobre eventos (añadir, editar, borrar y mostrar información). Sin este requisito, no se podría crear ningún evento, lo que lo hace esencial para la funcionalidad básica de la aplicación.
@@ -62,8 +63,10 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 |      9      |         Rº9         |   It nºx    |     6     |
 
 # Estimación de tiempo 
+[ISS.0.3](https://github.com/JoseFco05/ISOII-BC.05/issues/3)
 
 # Diagramas de Casos de Uso
+[ISS.0.4](https://github.com/JoseFco05/ISOII-BC.05/issues/4)
 
 ## Software Alumno
 ![Captura1](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/86ea8550-2154-49c1-bbc5-d1a73fae3e31)
@@ -78,6 +81,7 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 ![Captura4](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/8ff4d487-be37-48cf-bc73-ff3b46a09cbf)
 
 # Planificación realizada
+[ISS.0.5](https://github.com/JoseFco05/ISOII-BC.05/issues/5)
 La planificación del trabajo con todas sus iteraciones sería el siguiente:
 ![Noviembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/1f87109c-a552-4040-9f6e-0897bcd192da)
 ![Diciembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/6ea08368-c448-4e26-90f2-4059172bd5b3)
