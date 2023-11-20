@@ -27,7 +27,7 @@ Diagrama de análisis:
 ## Implementación (Marcos y Alejandro)
 ## Pruebas (Alejandro y Jesús)
 Durante la fase de pruebas en nuestro entorno de programación (java), hemos realizado un testeo de cada una de las clases y con eso hemos mejorado la gestión de excepciones, detectado fallos, etc. Además incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
-
+```java
 public class TestOrganizadorEventos {
 
     // Método de prueba para la clase Gestionar_evento
@@ -63,3 +63,4 @@ public class TestOrganizadorEventos {
         testOrganizadorEventos();
     }
 }
+```
