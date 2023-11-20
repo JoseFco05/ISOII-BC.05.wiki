@@ -19,5 +19,6 @@
 * Casos de uso: CDU.x.
 * Requisito funcional: RF.x.
 * Personal / Recursos: P.x.
+* Issues: ISS.x
 
 ## INFORMACIÓN ADICIONAL
