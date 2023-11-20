@@ -28,6 +28,7 @@ En el siguiente apartado trataremos la prioridad que deben de tener estos requis
 
 # Prioridad de Implementación
 [ISS.0.2](https://github.com/JoseFco05/ISOII-BC.05/issues/2)
+
 Vamos a enumerar los distintos requisitos funcionales y de más prioritarios a menos, de tal forma que el primer requisito será lo primero que se aborde en el desarrollo:
 
 RF.1.Gestionar información sobre eventos (añadir, editar, borrar y mostrar información). Sin este requisito, no se podría crear ningún evento, lo que lo hace esencial para la funcionalidad básica de la aplicación.
@@ -82,6 +83,7 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 
 # Planificación realizada
 [ISS.0.5](https://github.com/JoseFco05/ISOII-BC.05/issues/5)
+
 La planificación del trabajo con todas sus iteraciones sería el siguiente:
 ![Noviembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/1f87109c-a552-4040-9f6e-0897bcd192da)
 ![Diciembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/6ea08368-c448-4e26-90f2-4059172bd5b3)
