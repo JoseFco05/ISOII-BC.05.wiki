@@ -33,27 +33,26 @@ public class TestOrganizadorEventos {
     // Método de prueba para la clase Gestionar_evento
     static void testGestionarEvento() {
         Gestionar_evento gestor = new Gestionar_evento();
-        gestor.crearEvento(); // Debería imprimir "Evento creado"
-        gestor.modificarEvento(); // Debería imprimir "Evento modificado"
+        gestor.crearEvento(); 
+        gestor.modificarEvento(); 
     }
 
     // Método de prueba para la clase Planificar_horario
     static void testPlanificarHorario() {
         Planificar_horario planificador = new Planificar_horario();
-        planificador.establecerHorario(); // Debería imprimir "Horario establecido"
+        planificador.establecerHorario(); 
     }
 
     // Método de prueba para la clase Eventos
     static void testEventos() {
         Eventos evento = new Eventos("Laboratorio ISO II", "2023-12-01");
-        evento.mostrarDetalles(); // Debería imprimir los detalles del evento
+        evento.mostrarDetalles(); 
     }
 
     // Método de prueba para la clase Organizador_eventos
     static void testOrganizadorEventos() {
         Organizador_eventos organizador = new Organizador_eventos();
         organizador.organizarEvento(); 
-        // Debería mostrar la interfaz y realizar las acciones de crear evento y establecer horario
     }
 
     public static void main(String[] args) {
