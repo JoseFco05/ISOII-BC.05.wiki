@@ -38,4 +38,4 @@ public class Asistencia {
     String asignatura;
 }
 ```
-## Pruebas ()
+## Pruebas (Jose Francisco y Miguel)
