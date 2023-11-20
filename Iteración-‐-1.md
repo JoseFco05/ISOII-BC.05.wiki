@@ -26,3 +26,4 @@ Diagrama de análisis:
 ## Diseño (Marcos y Alejandro)
 ## Implementación (Marcos y Alejandro)
 ## Pruebas (Alejandro y Jesús)
+Durante la fase de pruebas de nuestro programa en (java), hemos realizado un testeo de cada una de las clases. Con esto mejoramos la gestión de excepciones, e incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
