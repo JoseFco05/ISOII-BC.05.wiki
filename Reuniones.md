@@ -3,7 +3,7 @@ En esta sección se hará un registro de todas las reuniones que hará el equipo
 
 
 
-# Reunión Nº2 - 21/10/2023 09:30
+# Reunión Nº2 - 21_10_2023 09:30
 
 ## Orden del día:
 
@@ -65,7 +65,7 @@ Reunión realizada de 09:30 a 11:03 de la mañana del Sábado 21 de Octubre con 
 
 
 
-# Reunión Nº3 - 04/11/2023 09:30
+# Reunión Nº3 - 04_11_2023 09:30
 
 ## Orden del día:
 
@@ -124,7 +124,7 @@ Reunión realizada de 09:30 a 11:04 de la mañana del Sábado 04 de Noviembre co
 * Alejandro Galán Moreno
 * Miguel Gómez Gómez-Lobo
 
-# Reunión Nº4 - 06/11/2023 20:00
+# Reunión Nº4 - 06_11_2023 20:00
 
 ## Orden del día:
 
@@ -180,7 +180,7 @@ Reunión realizada de 20:00 a 20:54 de la mañana del Lunes 06 de Noviembre con 
 * Miguel Gómez Gómez-Lobo
 
 
-# Reunión Nº5 - 10/11/2023 11:00
+# Reunión Nº5 - 10_11_2023 11:00
 
 ## Orden del día:
 
