@@ -76,3 +76,7 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 ![Captura4](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/8ff4d487-be37-48cf-bc73-ff3b46a09cbf)
 
 # Planificación realizada
+La planificación del trabajo con todas sus iteraciones sería el siguiente:
+![Noviembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/1f87109c-a552-4040-9f6e-0897bcd192da)
+![Diciembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/6ea08368-c448-4e26-90f2-4059172bd5b3)
+
