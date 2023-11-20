@@ -1,9 +1,17 @@
 # Iteración 2
 En esta segunda iteración se va a desarrollar el CDU.2. Registrar la asistencia de un miembro de la comunidad a un evento.
 
-## Requisitos ()
+## Requisitos (Marcos y Alejandro)
+Para la realización de la iteración 2, hemos capturado los siguientes requisitos:
 
-## Análisis ()
+1. Registro de asignaturas
+2. Registro de usuarios (Profesores y alumnos)
+3. Asignación de profesores a cursos.
+4. Asignación de alumnos a cursos.
+5. Visualización de asignaciones.
+6. Modificación de asignaciones.
+
+## Análisis (Marcos y Alejandro)
 
 ## Diseño (Jesús y Alejandro)
 
