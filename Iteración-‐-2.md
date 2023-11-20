@@ -2,6 +2,8 @@
 En esta segunda iteración se va a desarrollar el CDU.2. Registrar la asistencia de un miembro de la comunidad a un evento.
 
 ## Requisitos (Marcos y Alejandro)
+[ISS.2.1](https://github.com/JoseFco05/ISOII-BC.05/issues/11)
+
 Para la realización de la iteración 2, hemos capturado los siguientes requisitos:
 
 1. Registro de asignaturas
@@ -12,10 +14,14 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 6. Modificación de asignaciones.
 
 ## Análisis (Marcos y Alejandro)
+[ISS.2.2](https://github.com/JoseFco05/ISOII-BC.05/issues/12)
 
 ## Diseño (Jesús y Alejandro)
+[ISS.2.3](https://github.com/JoseFco05/ISOII-BC.05/issues/13)
 
 ## Implementación (Jesús y Alejandro)
+[ISS.2.4](https://github.com/JoseFco05/ISOII-BC.05/issues/14)
+
 Se ha realizado la implementación del código correspondiente a la iteración 2, de acuerdo a lo generado en el apartado de diseño.
 ```java
 public class Usuario {
@@ -39,3 +45,4 @@ public class Asistencia {
 }
 ```
 ## Pruebas (Jose Francisco y Miguel)
+[ISS.2.5](https://github.com/JoseFco05/ISOII-BC.05/issues/15)
