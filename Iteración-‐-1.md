@@ -27,3 +27,39 @@ Diagrama de análisis:
 ## Implementación (Marcos y Alejandro)
 ## Pruebas (Alejandro y Jesús)
 Durante la fase de pruebas en nuestro entorno de programación (java), hemos realizado un testeo de cada una de las clases y con eso hemos mejorado la gestión de excepciones, detectado fallos, etc. Además incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
+
+public class TestOrganizadorEventos {
+
+    // Método de prueba para la clase Gestionar_evento
+    static void testGestionarEvento() {
+        Gestionar_evento gestor = new Gestionar_evento();
+        gestor.crearEvento(); // Debería imprimir "Evento creado"
+        gestor.modificarEvento(); // Debería imprimir "Evento modificado"
+    }
+
+    // Método de prueba para la clase Planificar_horario
+    static void testPlanificarHorario() {
+        Planificar_horario planificador = new Planificar_horario();
+        planificador.establecerHorario(); // Debería imprimir "Horario establecido"
+    }
+
+    // Método de prueba para la clase Eventos
+    static void testEventos() {
+        Eventos evento = new Eventos("Laboratorio ISO II", "2023-12-01");
+        evento.mostrarDetalles(); // Debería imprimir los detalles del evento
+    }
+
+    // Método de prueba para la clase Organizador_eventos
+    static void testOrganizadorEventos() {
+        Organizador_eventos organizador = new Organizador_eventos();
+        organizador.organizarEvento(); 
+        // Debería mostrar la interfaz y realizar las acciones de crear evento y establecer horario
+    }
+
+    public static void main(String[] args) {
+        testGestionarEvento();
+        testPlanificarHorario();
+        testEventos();
+        testOrganizadorEventos();
+    }
+}
