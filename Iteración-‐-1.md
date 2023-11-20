@@ -2,6 +2,8 @@
 En esta primera iteración se va a desarrollar el CDU.1. Gestionar información sobre eventos.
 
 ## Requisitos (Miguel y Jose Francisco)
+[ISS.1.1](https://github.com/JoseFco05/ISOII-BC.05/issues/6)
+
 Para este caso de uso se han captado los siguientes requisitos, los cuales forman parte del mismo grupo funcional:
 * Añadir información sobre los eventos.
 * Editar información sobre los eventos.
@@ -10,6 +12,8 @@ Para este caso de uso se han captado los siguientes requisitos, los cuales forma
 * Planificar horarios de los eventos.
 
 ## Análisis (Miguel y Jose Francisco)
+[ISS.1.2](https://github.com/JoseFco05/ISOII-BC.05/issues/7)
+
 Para la fase de análisis de este caso de uso, hemos contemplado las siguientes clases y usuarios:
 * Organizador_eventos (usuario)
 * IU_Gestor (Clase de tipo interfaz)
@@ -24,11 +28,17 @@ Diagrama de análisis:
 ![Diagrama _análisis_IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/91663380/f053a0f3-2ede-43d1-8675-1d0f9d5aba0d)
 
 ## Diseño (Marcos y Alejandro)
+[ISS.1.3](https://github.com/JoseFco05/ISOII-BC.05/issues/8)
+
 En la fase de diseño, se crearán las distintas clases que hemos mencionado, así como los atributos de cada una de las clases, las relaciones entre ellas y los métodos:
 ![DISEÑO IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/93f947fe-9fc6-44c1-aacb-557a94445aa7)
 
 ## Implementación (Marcos y Alejandro)
+[ISS.1.4](https://github.com/JoseFco05/ISOII-BC.05/issues/9)
+
 ## Pruebas (Alejandro y Jesús)
+[ISS.1.5](https://github.com/JoseFco05/ISOII-BC.05/issues/10)
+
 Durante la fase de pruebas en nuestro entorno de programación (java), hemos realizado un testeo de cada una de las clases y con eso hemos mejorado la gestión de excepciones, detectado fallos, etc. Además incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
 ```java
 public class TestOrganizadorEventos {
