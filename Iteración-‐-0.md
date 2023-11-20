@@ -19,6 +19,8 @@ Requisitos necesarios para los gestores de eventos docentes:
 * CDU.8. Poder asignar los alumnos y profesores a un determinado curso/asignatura.
 * CDU.9. Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos).
 
+[ISS.1](https://github.com/JoseFco05/ISOII-BC.05/issues/1)
+
 # Casos de Uso
 Vemos que nuestro problema se basa en un programa cliente-servidor, por tanto haremos 3 aplicaciones, una para los alumnos, otra para los organizadores de eventos docentes y otra para los gestores de estos eventos.
 
