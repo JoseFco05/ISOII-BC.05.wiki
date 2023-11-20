@@ -24,6 +24,9 @@ Diagrama de análisis:
 ![Diagrama _análisis_IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/91663380/f053a0f3-2ede-43d1-8675-1d0f9d5aba0d)
 
 ## Diseño (Marcos y Alejandro)
+En la fase de diseño, se crearán las distintas clases que hemos mencionado, así como los atributos de cada una de las clases, las relaciones entre ellas y los métodos:
+![DISEÑO IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/93f947fe-9fc6-44c1-aacb-557a94445aa7)
+
 ## Implementación (Marcos y Alejandro)
 ## Pruebas (Alejandro y Jesús)
 Durante la fase de pruebas en nuestro entorno de programación (java), hemos realizado un testeo de cada una de las clases y con eso hemos mejorado la gestión de excepciones, detectado fallos, etc. Además incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
