@@ -8,6 +8,7 @@ En esta segunda iteración se va a desarrollar el CDU.2. Registrar la asistencia
 ## Diseño (Jesús y Alejandro)
 
 ## Implementación (Jesús y Alejandro)
+Se ha realizado la implementación del código correspondiente a la iteración 2, de acuerdo a lo generado en el apartado de diseño.
 ```java
 public class Usuario {
     int id;
