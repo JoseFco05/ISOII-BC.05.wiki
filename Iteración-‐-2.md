@@ -1,7 +1,10 @@
 # Iteración 2
 En esta segunda iteración se va a desarrollar el CDU.2. Registrar la asistencia de un miembro de la comunidad a un evento.
 
-## Requisitos (Marcos y Alejandro)
+## Requisitos ![Version](https://img.shields.io/badge/%20IT_02-green)
+
+`Marcos Isabel` `Alejandro Gutierrez`
+
 [ISS.2.1](https://github.com/JoseFco05/ISOII-BC.05/issues/11)
 
 Para la realización de la iteración 2, hemos capturado los siguientes requisitos:
@@ -13,12 +16,15 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 5. Visualización de asignaciones.
 6. Modificación de asignaciones.
 
-## Análisis (Marcos y Alejandro)
+## Análisis ![Version](https://img.shields.io/badge/%20IT_02-green)
+
+`Marcos Isabel` `Alejandro Gutierrez`
+
 [ISS.2.2](https://github.com/JoseFco05/ISOII-BC.05/issues/12)
 
-# Diseño 
+## Diseño ![Version](https://img.shields.io/badge/%20IT_02-green)
 
-[Alejandro Galán](https://github.com/AleGalanM) [Jesús García-Peñuela](https://github.com/jesuusgpmp14)
+`Alejandro Galán` `Jesús García-Peñuela`
 
 [ISS.2.3](https://github.com/JoseFco05/ISOII-BC.05/issues/13)
 
@@ -27,7 +33,10 @@ Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para s
 ![Diagrama (IT2)](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/02a8deba-1230-4f8b-b051-a446fc70db72)
 
 
-## Implementación (Jesús y Alejandro)
+## Implementación ![Version](https://img.shields.io/badge/%20IT_02-green)
+
+`Alejandro Galán` `Jesús García-Peñuela`
+
 [ISS.2.4](https://github.com/JoseFco05/ISOII-BC.05/issues/14)
 
 Se ha realizado un ejemplo de código base para la implementación de la iteración 2, de acuerdo a lo generado en el apartado de diseño.
@@ -95,5 +104,8 @@ class GestorCursos {
 }
 
 ```
-## Pruebas (Jose Francisco y Miguel)
+## Pruebas ![Version](https://img.shields.io/badge/%20IT_02-green)
+
+`José Francisco Gómez` `Miguel Gómez`
+
 [ISS.2.5](https://github.com/JoseFco05/ISOII-BC.05/issues/15)
