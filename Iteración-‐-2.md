@@ -106,6 +106,6 @@ class GestorCursos {
 ```
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_02-green)
 
-`José Francisco Gómez` `Miguel Gómez`
+`José Francisco Gómez-Calcerrada` `Miguel Gómez`
 
 [ISS.2.5](https://github.com/JoseFco05/ISOII-BC.05/issues/15)
