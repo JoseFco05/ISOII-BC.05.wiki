@@ -27,9 +27,8 @@ Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para s
 ## Implementación (Jesús y Alejandro)
 [ISS.2.4](https://github.com/JoseFco05/ISOII-BC.05/issues/14)
 
-Se ha realizado la implementación del código correspondiente a la iteración 2, de acuerdo a lo generado en el apartado de diseño.
+Se ha realizado un ejemplo de código base para la implementación de la iteración 2, de acuerdo a lo generado en el apartado de diseño.
 ```java
-// Base class for all users
 class Usuario {
     protected String idUsuario;
     protected String contraseña;
