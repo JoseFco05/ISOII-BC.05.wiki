@@ -1,4 +1,4 @@
-# Iteración 2 ![Version](https://img.shields.io/badge/%20VERSION_1.0-blue)
+# ITERACIÓN 2 ![Version](https://img.shields.io/badge/%20VERSION_1.0-blue)
 En esta segunda iteración se va a desarrollar el CDU.2. Registrar la asistencia de un miembro de la comunidad a un evento.
 
 ## Requisitos ![Version](https://img.shields.io/badge/%20IT_02-green)
