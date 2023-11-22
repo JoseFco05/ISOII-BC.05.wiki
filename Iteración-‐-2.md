@@ -25,9 +25,8 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 Se ha realizado la implementación del código correspondiente a la iteración 2, de acuerdo a lo generado en el apartado de diseño.
 ```java
 public class Usuario {
-    int id;
-    String nombre;
-    String email;
+    int idUsuario;
+    String contraseña;
 }
 
 public class Evento {
