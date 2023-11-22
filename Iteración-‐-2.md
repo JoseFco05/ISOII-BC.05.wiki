@@ -29,24 +29,69 @@ Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para s
 
 Se ha realizado la implementación del código correspondiente a la iteración 2, de acuerdo a lo generado en el apartado de diseño.
 ```java
-public class Usuario {
-    String idUsuario;
-    String contraseña;
+// Base class for all users
+class Usuario {
+    protected String idUsuario;
+    protected String contraseña;
+
+    public void inscribirCurso(Curso c) {
+    }
+
+    public void desvincularCurso(Curso c) {
+    }
 }
 
-public class Evento {
-    String id;
-    String titulo;
-    Date fecha;
-    String ubicacion;
+class Alumno extends Usuario {
 }
 
-public class Asistencia {
-    int id_usuario;
-    int id_evento;
-    String hora_registro;
-    String asignatura;
+class Profesor extends Usuario {
+    public void asignarCurso(Curso c) {
+    }
+
+    public void desvincularCurso(Curso c) {
+    }
 }
+
+class Asignatura {
+    private String idAsignatura;
+    private String nombre;
+
+    public void añadirAsignatura() {
+    }
+
+    public void editarAsignatura() {
+    }
+
+    public void borrarAsignatura() {
+    }
+}
+
+class Curso {
+    private String idCurso;
+    private String horario;
+    private String sala;
+
+    public void mostrarAsignaciones() {
+    }
+}
+
+class GestorCursos {
+    public void añadirCurso(Curso c) {
+    }
+
+    public void editarCurso(Curso c) {
+    }
+
+    public void borrarCurso(Curso c) {
+    }
+
+    public void asignarProfesor(Profesor p, Curso c) {
+    }
+
+    public void asignarAlumno(Alumno a, Curso c) {
+    }
+}
+
 ```
 ## Pruebas (Jose Francisco y Miguel)
 [ISS.2.5](https://github.com/JoseFco05/ISOII-BC.05/issues/15)
