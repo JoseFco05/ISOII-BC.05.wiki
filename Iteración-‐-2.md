@@ -18,8 +18,6 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 
 # Diseño 
 
-<span style="background-color: #eeeeee; color: #333333; padding: 2px 6px; border-radius: 4px;">v0.0.1 SNAPSHOT</span>
-
 [Alejandro Galán](https://github.com/AleGalanM) [Jesús García-Peñuela](https://github.com/jesuusgpmp14)
 
 [ISS.2.3](https://github.com/JoseFco05/ISOII-BC.05/issues/13)
