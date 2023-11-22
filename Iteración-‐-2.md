@@ -18,6 +18,7 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 
 ## Diseño (Jesús y Alejandro)
 [ISS.2.3](https://github.com/JoseFco05/ISOII-BC.05/issues/13)
+
 ![Diagrama (IT2)](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/02a8deba-1230-4f8b-b051-a446fc70db72)
 
 
