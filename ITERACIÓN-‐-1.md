@@ -1,4 +1,4 @@
-# Iteración 1
+# ITERACIÓN 1 ![Version](https://img.shields.io/badge/%20VERSION_1.0-blue)
 En esta primera iteración se va a desarrollar el CDU.1. Gestionar información sobre eventos.
 
 ## Requisitos (Miguel y Jose Francisco)
