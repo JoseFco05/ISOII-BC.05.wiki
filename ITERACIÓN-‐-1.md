@@ -1,7 +1,7 @@
 # ITERACIÓN 1 ![Version](https://img.shields.io/badge/%20VERSION_1.0-blue)
 En esta primera iteración se va a desarrollar el CDU.1. Gestionar información sobre eventos.
 
-## Requisitos ![Version](https://img.shields.io/badge/%20IT_02-green)
+## Requisitos ![Version](https://img.shields.io/badge/%20IT_01-green)
 
 `Miguel Gómez` `José Francisco Gómez-Calcerrada`
 
@@ -14,7 +14,7 @@ Para este caso de uso se han captado los siguientes requisitos, los cuales forma
 * Mostrar información sobre los eventos.
 * Planificar horarios de los eventos.
 
-## Análisis ![Version](https://img.shields.io/badge/%20IT_02-green)
+## Análisis ![Version](https://img.shields.io/badge/%20IT_01-green)
 
 `Miguel Gómez` `José Francisco Gómez-Calcerrada`
 
@@ -33,7 +33,7 @@ La clase de Gestionar_evento engloba todos los requisitos nombrados en el aparta
 Diagrama de análisis:
 ![Diagrama _análisis_IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/91663380/f053a0f3-2ede-43d1-8675-1d0f9d5aba0d)
 
-## Diseño ![Version](https://img.shields.io/badge/%20IT_02-green)
+## Diseño ![Version](https://img.shields.io/badge/%20IT_01-green)
 
 `Marcos Isabel` `Alejandro Gutiérrez`
 
@@ -42,13 +42,13 @@ Diagrama de análisis:
 En la fase de diseño, se crearán las distintas clases que hemos mencionado, así como los atributos de cada una de las clases, las relaciones entre ellas y los métodos:
 ![DISEÑO IT1](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/93f947fe-9fc6-44c1-aacb-557a94445aa7)
 
-## Implementación ![Version](https://img.shields.io/badge/%20IT_02-green)
+## Implementación ![Version](https://img.shields.io/badge/%20IT_01-green)
 
 `Marcos Isabel` `Alejandro Gutiérrez`
 
 [ISS.1.4](https://github.com/JoseFco05/ISOII-BC.05/issues/9)
 
-## Pruebas ![Version](https://img.shields.io/badge/%20IT_02-green)
+## Pruebas ![Version](https://img.shields.io/badge/%20IT_01-green)
 
 `Alejandro Galán` `Jesús García-Peñuela`
 
