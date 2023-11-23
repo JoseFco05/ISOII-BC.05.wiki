@@ -1,4 +1,4 @@
-# Iteración 3
+# ITERACIÓN 3 ![Version](https://img.shields.io/badge/%20VERSION_1.0-blue)
 Para esta iteración se van a desarrollar tres casos de uso de manera simultanea, los cuales son el CDU.2, el CDU.3 y el CDU.6.
 
 ## Requisitos
