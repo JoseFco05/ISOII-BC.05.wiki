@@ -53,18 +53,30 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 
 | Caso de Uso | Requisito Funcional |  Iteración  | Prioridad |
 |:-----------:|:-------------------:|:-----------:|:---------:|
-|      1      |         Rº1         |   It nºx    |     1     |
-|      2      |         Rº2         |   It nºx    |     3     |
-|      3      |         Rº3         |   It nºx    |     5     |
-|      4      |         Rº4         |   It nºx    |     8     |
-|      5      |         Rº5         |   It nºx    |     7     |
-|      6      |         Rº6         |   It nºx    |     4     |
-|      7      |         Rº7         |   It nºx    |     9     | 
-|      8      |         Rº8         |   It nºx    |     2     |
-|      9      |         Rº9         |   It nºx    |     6     |
+|      1      |        RF.1         |     IT.1    |     1     |
+|      2      |        RF.2         |     IT.3    |     3     |
+|      3      |        RF.3         |     IT.3    |     3     |
+|      4      |        RF.4         |     IT.5    |     5     |
+|      5      |        RF.5         |     IT.4    |     4     |
+|      6      |        RF.6         |     IT.3    |     3     |
+|      7      |        RF.7         |     IT.5    |     5     | 
+|      8      |        RF.8         |     IT.2    |     2     |
+|      9      |        RF.9         |     IT.4    |     4     |
 
 # Estimación de tiempo 
 [ISS.0.3](https://github.com/JoseFco05/ISOII-BC.05/issues/3)
+
+| Caso de Uso | Requisito Funcional | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|:-----------:|:-------------------:|:----------:|:--------:|:------:|:--------------:|:-------:|
+|      1      |        RF.1         |      3     |     5    |   10   |       23       |    4    |
+|      2      |        RF.2         |      3     |     9    |   12   |       22       |    20   |
+|      3      |        RF.3         |      2     |     7    |   10   |       18       |    8    |     
+|      4      |        RF.4         |      2     |     6    |   8    |       15       |    9    |
+|      5      |        RF.5         |      4     |     10   |   22   |       35       |    10   |
+|      6      |        RF.6         |      3     |     8    |   13   |       21       |    15   |
+|      7      |        RF.7         |      2     |     5    |   6    |       11       |    12   |
+|      8      |        RF.8         |      4     |     4    |   12   |       26       |    4    |
+|      9      |        RF.9         |      3     |     10   |   20   |       33       |    9    |
 
 # Diagramas de Casos de Uso
 [ISS.0.4](https://github.com/JoseFco05/ISOII-BC.05/issues/4)
@@ -84,7 +96,8 @@ La prioridad puede variar según el proyecto se desarrolle y las anteriores func
 # Planificación realizada
 [ISS.0.5](https://github.com/JoseFco05/ISOII-BC.05/issues/5)
 
-La planificación del trabajo con todas sus iteraciones sería el siguiente:
+## Versión 1.0
+La primera versión de la planificación del trabajo con todas sus iteraciones sería el siguiente:
 ![Noviembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/1f87109c-a552-4040-9f6e-0897bcd192da)
 ![Diciembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/6ea08368-c448-4e26-90f2-4059172bd5b3)
 
