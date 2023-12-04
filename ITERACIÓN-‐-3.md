@@ -7,7 +7,7 @@ Para esta iteración se van a desarrollar tres casos de uso de manera simultanea
 
 ### CDU.3
 
-### CDU.4
+### CDU.6
 
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.2](https://github.com/JoseFco05/ISOII-BC.05/issues/17)
@@ -15,7 +15,7 @@ Para esta iteración se van a desarrollar tres casos de uso de manera simultanea
 
 ### CDU.3
 
-### CDU.4
+### CDU.6
 
 # Diseño ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.3](https://github.com/JoseFco05/ISOII-BC.05/issues/18)
@@ -23,7 +23,7 @@ Para esta iteración se van a desarrollar tres casos de uso de manera simultanea
 
 ### CDU.3
 
-### CDU.4
+### CDU.6
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.4](https://github.com/JoseFco05/ISOII-BC.05/issues/19)
@@ -31,7 +31,7 @@ Para esta iteración se van a desarrollar tres casos de uso de manera simultanea
 
 ### CDU.3
 
-### CDU.4
+### CDU.6
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.5](https://github.com/JoseFco05/ISOII-BC.05/issues/20)
@@ -39,4 +39,4 @@ Para esta iteración se van a desarrollar tres casos de uso de manera simultanea
 
 ### CDU.3
 
-### CDU.4
+### CDU.6
