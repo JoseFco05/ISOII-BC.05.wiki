@@ -101,3 +101,4 @@ La primera versión de la planificación del trabajo con todas sus iteraciones s
 ![Noviembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/1f87109c-a552-4040-9f6e-0897bcd192da)
 ![Diciembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/6ea08368-c448-4e26-90f2-4059172bd5b3)
 
+La tabla con los costes y más detalles está en el apartado de código de la iteración 0. También se puede acceder a ella clickando en este [este](https://github.com/JoseFco05/ISOII-BC.05/tree/It0-Desarrollo) enlace.
