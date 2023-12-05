@@ -10,6 +10,8 @@ CDU.3.Generar documento de asistencia con firma digital del docente. Aporta vali
 ## Requisitos ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.1](https://github.com/JoseFco05/ISOII-BC.05/issues/16)
 
+`Alejandro Galán`
+
 Para la realización de de la iteración 3 hemos sometido a estos casos de uso a un proceso de captura de requisitos, obteniendo los siguientes requisitos:
 
 ### CDU Nº2:
@@ -29,6 +31,9 @@ Para la realización de de la iteración 3 hemos sometido a estos casos de uso a
 
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.2](https://github.com/JoseFco05/ISOII-BC.05/issues/17)
+
+`Alejandro Galán`
+
 ### CDU.2
 
 ### CDU.3
@@ -37,6 +42,9 @@ Para la realización de de la iteración 3 hemos sometido a estos casos de uso a
 
 # Diseño ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.3](https://github.com/JoseFco05/ISOII-BC.05/issues/18)
+
+`Alejandro Galán`
+
 ### CDU.2
 
 ### CDU.3
