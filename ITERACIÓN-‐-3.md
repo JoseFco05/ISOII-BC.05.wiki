@@ -20,13 +20,13 @@ Para la realización de de la iteración 3 hemos sometido a estos casos de uso a
 3. Reporte de Asistencia: Generar reportes de asistencia para los organizadores del evento.
 
 ### CDU Nº3:
-1. Visualización de Eventos: Mostrar una lista de eventos próximos disponibles para asistir.
-2. Información del Evento: Proveer detalles completos del evento, incluyendo fecha, hora, ubicación (física o enlace en línea), etc.
+4. Visualización de Eventos: Mostrar una lista de eventos próximos disponibles para asistir.
+5. Información del Evento: Proveer detalles completos del evento, incluyendo fecha, hora, ubicación (física o enlace en línea), etc.
 
 ### CDU Nº6:
-1. Generación de Documentos: Crear documentos de asistencia (en formato PDF) para cada evento.
-2. Firma Digital: Integrar una función para que los docentes puedan firmar digitalmente los documentos de asistencia.
-3. Almacenamiento de Documentos: Facilitar el envío o la descarga de documentos de asistencia por parte de los alumnos.
+6. Generación de Documentos: Crear documentos de asistencia (en formato PDF) para cada evento.
+7. Firma Digital: Integrar una función para que los docentes puedan firmar digitalmente los documentos de asistencia.
+8. Almacenamiento de Documentos: Facilitar el envío o la descarga de documentos de asistencia por parte de los alumnos.
 
 
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_03-green)
@@ -34,22 +34,24 @@ Para la realización de de la iteración 3 hemos sometido a estos casos de uso a
 
 `Alejandro Galán`
 
-### CDU.2
+Ahora vamos a identificar los diferentes tipos de usuarios que van a tomar parte en estos casos de uso y sus clases:
 
-### CDU.3
+* Alumno(usuario)
+* Gestor_Asistencia(Clase de tipo control)
+* Eventos(Clase de tipo entidad)
+* IU_Alumno(Clase de tipo interfaz)
+* Aut_Firma(Clase de tipo control)
 
-### CDU.6
+La clase de IU_Alumno sería la clase que trataría el apartado de la interfaz de usuario. La clase de Gestior_Asitencia engloba todos los requisitos nombrados para mostrar los eventos y su información, así como la generación de reportes y documentos acreditativos. La clase Aut_Firma se encargará de gestionar las firmas digitales de los organizadores de eventos.
+
+![Analisis IT3](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/139ec75d-dd76-4dad-808d-c6cd3dcc0a54)
 
 # Diseño ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.3](https://github.com/JoseFco05/ISOII-BC.05/issues/18)
 
 `Alejandro Galán`
 
-### CDU.2
 
-### CDU.3
-
-### CDU.6
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.4](https://github.com/JoseFco05/ISOII-BC.05/issues/19)
