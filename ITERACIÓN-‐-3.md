@@ -51,6 +51,9 @@ La clase de IU_Alumno sería la clase que trataría el apartado de la interfaz d
 
 `Alejandro Galán`
 
+El diagrama de clase representa las cinco clases creadas con sus atributos, métodos y relaciones para una buena implementación de los casos de uso requeridos anteriormente.
+
+![Diseño IT3](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/bceb28bc-3d17-4215-bd1f-49c94f63726c)
 
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_03-green)
