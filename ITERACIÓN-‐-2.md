@@ -22,6 +22,13 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 
 [ISS.2.2](https://github.com/JoseFco05/ISOII-BC.05/issues/12)
 
+Para la fase de analisis de este caso de uso, hemos contemplado las siguientes clases y usuarios:
+
+* Administrador_Académico (usuario)
+* IU_GestorAsignaciones
+![image](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/f6cc5a0f-4e07-4d47-b5ad-6f59ed7fa02f)
+
+
 ## Diseño ![Version](https://img.shields.io/badge/%20IT_02-green)
 
 `Alejandro Galán` `Jesús García-Peñuela`
