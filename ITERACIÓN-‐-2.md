@@ -46,71 +46,8 @@ Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para s
 
 [ISS.2.4](https://github.com/JoseFco05/ISOII-BC.05/issues/14)
 
-Se ha realizado un ejemplo de código base para la implementación de la iteración 2, de acuerdo a lo generado en el apartado de diseño.
-```java
-class Usuario {
-    protected String idUsuario;
-    protected String contraseña;
+Se ha implementado en el branch It2-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta iteración.
 
-    public void inscribirCurso(Curso c) {
-    }
-
-    public void desvincularCurso(Curso c) {
-    }
-}
-
-class Alumno extends Usuario {
-}
-
-class Profesor extends Usuario {
-    public void asignarCurso(Curso c) {
-    }
-
-    public void desvincularCurso(Curso c) {
-    }
-}
-
-class Asignatura {
-    private String idAsignatura;
-    private String nombre;
-
-    public void añadirAsignatura() {
-    }
-
-    public void editarAsignatura() {
-    }
-
-    public void borrarAsignatura() {
-    }
-}
-
-class Curso {
-    private String idCurso;
-    private String horario;
-    private String sala;
-
-    public void mostrarAsignaciones() {
-    }
-}
-
-class GestorCursos {
-    public void añadirCurso(Curso c) {
-    }
-
-    public void editarCurso(Curso c) {
-    }
-
-    public void borrarCurso(Curso c) {
-    }
-
-    public void asignarProfesor(Profesor p, Curso c) {
-    }
-
-    public void asignarAlumno(Alumno a, Curso c) {
-    }
-}
-
-```
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_02-green)
 
 `José Francisco Gómez-Calcerrada` `Miguel Gómez`
