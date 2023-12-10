@@ -57,11 +57,7 @@ El diagrama de clase representa las cinco clases creadas con sus atributos, mét
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.4](https://github.com/JoseFco05/ISOII-BC.05/issues/19)
-### CDU.2
-
-### CDU.3
-
-### CDU.6
+Se ha implementado en el branch It3-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta Iteración
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.5](https://github.com/JoseFco05/ISOII-BC.05/issues/20)
