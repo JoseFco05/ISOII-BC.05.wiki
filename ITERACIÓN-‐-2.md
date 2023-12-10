@@ -22,10 +22,20 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 
 [ISS.2.2](https://github.com/JoseFco05/ISOII-BC.05/issues/12)
 
-Para la fase de analisis de este caso de uso, hemos contemplado las siguientes clases y usuarios:
+Para la fase de análisis de este caso de uso, hemos contemplado las siguientes clases y usuarios:
 
 * Administrador_Académico (usuario)
-* IU_GestorAsignaciones
+* IU_GestorAsignaciones (Clase de tipo interfaz)
+* Gestionar_Asignaciones (Clase de tipo control)
+* Registrar_Usuario (Clase de tipo control)
+* Registrar_Curso (Clase de tipo control)
+* Curso (Clase de tipo entidad)
+* Usuario (Clase de tipo entidad)
+
+En este caso, la clase IU_GestorAsignaciones sería la clase que trataría el apartado de la interfaz de usuario. La clase Registrar_Usuario y Registrar_Curso son las encargadas de añadir a un curso determinado el usuario que lo desee, mientras que 
+Gestionar_Asignaciones se encarga de gestionar los usuarios que se asignan a los cursos.
+
+Diagrama de análisis:
 ![image](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/f6cc5a0f-4e07-4d47-b5ad-6f59ed7fa02f)
 
 
