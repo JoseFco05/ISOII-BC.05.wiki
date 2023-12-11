@@ -46,8 +46,9 @@ En la fase de diseño, se crearán las distintas clases que hemos mencionado, as
 
 `Marcos Isabel` `Alejandro Gutiérrez`
 
-Se ha implementado en el branch It1-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta iteración.
 [ISS.1.4](https://github.com/JoseFco05/ISOII-BC.05/issues/9)
+
+Se ha implementado en el branch It1-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta iteración.
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_01-green)
 
