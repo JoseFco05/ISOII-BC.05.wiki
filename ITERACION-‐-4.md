@@ -43,6 +43,10 @@ La clase de IU_Alumno sería la clase que trataría el apartado de la interfaz d
 # Diseño ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Marcos Isabel` `Miguel Gómez`
 
+Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para su representación. Atributos, métodos y relaciones también definidos.
+
+![image](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/77a89295-401f-4eef-93c6-1a85cfee2dde)
+
 
 
 
