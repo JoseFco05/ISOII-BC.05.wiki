@@ -10,7 +10,7 @@ CDU.3.Generar documento de asistencia con firma digital del docente. Aporta vali
 ## Requisitos ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.1](https://github.com/JoseFco05/ISOII-BC.05/issues/16)
 
-`Alejandro Galán`
+`Alejandro Galán` `Jesús García-Peñuela`
 
 Para la realización de de la iteración 3 hemos sometido a estos casos de uso a un proceso de captura de requisitos, obteniendo los siguientes requisitos:
 
@@ -32,7 +32,7 @@ Para la realización de de la iteración 3 hemos sometido a estos casos de uso a
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.2](https://github.com/JoseFco05/ISOII-BC.05/issues/17)
 
-`Alejandro Galán`
+`Marcos Isabel` `Alejandro Gutierrez`
 
 Ahora vamos a identificar los diferentes tipos de usuarios que van a tomar parte en estos casos de uso y sus clases:
 
@@ -49,7 +49,7 @@ La clase de IU_Alumno sería la clase que trataría el apartado de la interfaz d
 # Diseño ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.3](https://github.com/JoseFco05/ISOII-BC.05/issues/18)
 
-`Alejandro Galán`
+`Alejandro Galán` `Miguel Gómez`
 
 El diagrama de clase representa las cinco clases creadas con sus atributos, métodos y relaciones para una buena implementación de los casos de uso requeridos anteriormente.
 
@@ -58,12 +58,15 @@ El diagrama de clase representa las cinco clases creadas con sus atributos, mét
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.4](https://github.com/JoseFco05/ISOII-BC.05/issues/19)
 
-`Jose Francisco Gómez-Calcerrada`
+`Jose Francisco Gómez-Calcerrada` `Jesús García-Peñuela`
 
 Se ha implementado en el branch It3-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta Iteración
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_03-green)
 [ISS.3.5](https://github.com/JoseFco05/ISOII-BC.05/issues/20)
+
+`Miguel Gómez` `Alejandro Gutierrez`
+
 ### CDU.2
 
 ### CDU.3
