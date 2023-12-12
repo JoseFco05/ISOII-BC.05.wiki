@@ -102,3 +102,10 @@ La primera versión de la planificación del trabajo con todas sus iteraciones s
 ![Diciembre](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/6ea08368-c448-4e26-90f2-4059172bd5b3)
 
 La tabla con los costes y más detalles está en el apartado de código de la iteración 0. También se puede acceder a ella clickando en este [este](https://github.com/JoseFco05/ISOII-BC.05/tree/It0-Desarrollo) enlace.
+
+## Versión 2.0
+En esta segunda versión de la planificación, podemos ver el caso Problemas de Planificación. Este retraso se debe a que tuvimos que destinar algo de tiempo para errores que habíamos cometido y la revisión de cada una de las iteraciones hechas hasta ese momento. A continuación, mostramos la planificación actualizada:
+![Noviembre 2 0](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/5072fdee-0de9-4ab5-9989-cef0c14a5942)
+![Diciembre 2 0](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/1461025b-f027-40cc-96c5-64835053297c)
+
+También, en esta nueva planificación se puede ver que por cada iteración vamos a realizar distintos casos de uso. Por ejemplo, en la iteración 3 se llevaran a cabo los casos de uso 2, 3 y 6, en la iteración 4 los casos de uso 5 y 9, y por último, en la iteración 5 se realizarán los casos de uso 4 y 7.
