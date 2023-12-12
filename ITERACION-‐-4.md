@@ -5,7 +5,7 @@ CDU.5.Gestionar información de los eventos y de los alumnos (hay 6 opciones). A
 
 CDU.9.Poder generar informes (de actividad organizativa, de actividad asistencial o de eventos). Esencial para los gestores para entender y analizar la participación y asistencia.
 
-## Requisitos ![Version](https://img.shields.io/badge/%20IT_03-green)
+## Requisitos ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Alejandro Galán` `Alejandro Gutierrez`
 
 Para la realización de de la iteración 4 hemos sometido a estos casos de uso a un proceso de captura de requisitos, obteniendo los siguientes requisitos:
@@ -24,7 +24,7 @@ Para la realización de de la iteración 4 hemos sometido a estos casos de uso a
 9. Generar Informes de Eventos
 10. Personalización de Informes
 
-## Análisis ![Version](https://img.shields.io/badge/%20IT_03-green)
+## Análisis ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Jose Francisco Gómez-Calcerrada` `Jesús García-Peñuela`
 
 Ahora vamos a identificar los diferentes tipos de usuarios que van a tomar parte en estos casos de uso y sus clases:
@@ -40,16 +40,16 @@ La clase de IU_Alumno sería la clase que trataría el apartado de la interfaz d
 ![image](https://github.com/JoseFco05/ISOII-BC.05/assets/146329767/118571ec-4cb0-49f7-8f43-67d40ce3ce5a)
 
 
-# Diseño ![Version](https://img.shields.io/badge/%20IT_03-green)
+# Diseño ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Marcos Isabel` `Miguel Gómez`
 
 
 
 
-## Implementación ![Version](https://img.shields.io/badge/%20IT_03-green)
+## Implementación ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Jose Francisco Gómez-Calcerrada` `Jesús García-Peñuela`
 
 
 
-## Pruebas ![Version](https://img.shields.io/badge/%20IT_03-green)
+## Pruebas ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Marcos Isabel` `Miguel Gómez`
