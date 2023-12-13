@@ -14,6 +14,7 @@
 * Maven
 * Eclipse IDE
 * Git
+* JUnit
 
 ## NOTACIÓN UTILIZADA 
 * Casos de uso: CDU.x.
