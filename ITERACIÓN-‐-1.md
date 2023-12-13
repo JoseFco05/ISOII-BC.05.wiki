@@ -58,5 +58,7 @@ Este código se puede ver pinchando en [este](https://github.com/JoseFco05/ISOII
 [ISS.1.5](https://github.com/JoseFco05/ISOII-BC.05/issues/10)
 
 Durante la fase de pruebas en nuestro entorno de programación (java) con ayuda de JUnit, hemos realizado un testeo de cada una de las clases y con eso hemos mejorado la gestión de excepciones, detectado fallos, etc. Además incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
+
 Para ello se han creado diversas clases de apoyo con la que realizamos los test correspondientes para cada método, aplicando diversos casos de prueba, con los que finalmente hemos obtenido un 100% de cobertura. Este método lo realizaremos, además de en esta iteración, en el resto de ellas.
+
 Para poder acceder al código del testeo hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It1-Desarrollo/LAB/test/src/java).
