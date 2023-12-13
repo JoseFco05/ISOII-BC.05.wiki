@@ -49,6 +49,7 @@ En la fase de diseño, se crearán las distintas clases que hemos mencionado, as
 [ISS.1.4](https://github.com/JoseFco05/ISOII-BC.05/issues/9)
 
 Se ha implementado en el branch It1-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta iteración.
+Este código se puede ver pinchando en [este](https://github.com/JoseFco05/ISOII-BC.05/tree/It1-Desarrollo/LAB/src/main) enlace.
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_01-green)
 
@@ -56,40 +57,6 @@ Se ha implementado en el branch It1-Desarrollo la implementación de Maven de es
 
 [ISS.1.5](https://github.com/JoseFco05/ISOII-BC.05/issues/10)
 
-Durante la fase de pruebas en nuestro entorno de programación (java), hemos realizado un testeo de cada una de las clases y con eso hemos mejorado la gestión de excepciones, detectado fallos, etc. Además incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
-```java
-public class TestOrganizadorEventos {
-
-    // Método de prueba para la clase Gestionar_evento
-    static void testGestionarEvento() {
-        Gestionar_evento gestor = new Gestionar_evento();
-        gestor.crearEvento(); 
-        gestor.modificarEvento(); 
-    }
-
-    // Método de prueba para la clase Planificar_horario
-    static void testPlanificarHorario() {
-        Planificar_horario planificador = new Planificar_horario();
-        planificador.establecerHorario(); 
-    }
-
-    // Método de prueba para la clase Eventos
-    static void testEventos() {
-        Eventos evento = new Eventos("Laboratorio ISO II", "2023-12-01");
-        evento.mostrarDetalles(); 
-    }
-
-    // Método de prueba para la clase Organizador_eventos
-    static void testOrganizadorEventos() {
-        Organizador_eventos organizador = new Organizador_eventos();
-        organizador.organizarEvento(); 
-    }
-
-    public static void main(String[] args) {
-        testGestionarEvento();
-        testPlanificarHorario();
-        testEventos();
-        testOrganizadorEventos();
-    }
-}
-```
+Durante la fase de pruebas en nuestro entorno de programación (java) con ayuda de JUnit, hemos realizado un testeo de cada una de las clases y con eso hemos mejorado la gestión de excepciones, detectado fallos, etc. Además incorporamos mecanismos de control más sólidos y optimizamos nuestro código para futuras implementaciones.
+Para ello se han creado diversas clases de apoyo con la que realizamos los test correspondientes para cada método, aplicando diversos casos de prueba, con los que finalmente hemos obtenido un 100% de cobertura. Este método lo realizaremos, además de en esta iteración, en el resto de ellas.
+Para poder acceder al código del testeo hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It1-Desarrollo/LAB/test/src/java).
