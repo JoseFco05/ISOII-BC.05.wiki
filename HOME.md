@@ -23,13 +23,13 @@
 * Issues: ISS.x
 
 ## ROLES
-*Programador: Es el rol mas general, todos los miembros son programadores.
-*IDR: Ingeniero de requisitos, los miembros que tengan este rol se encargan de realizar mayoritariamente los requisitos.
-*IDD: Ingeniero de diseño, los miembros que tengan este rol se encargan de realizar mayoritariamente el diseño.
-*Tester: Los miembros que tengan este rol se encargarán de realizar mayoritariamente las pruebas.
-*Gestor de calendario: Los miembros que tengan este rol se encargarán de gestionar el calendario y la planificación.
-*Gestor de issues: Los miembros que tengan este rol se encargarán de gestionar todas las issues.
-*Gestor de milestones: Los miembros que tengan este rol se encargarán de gestionar todas las milestones.
-*Secretario: Los miembros que tengan este rol se encargarán de redactar el cuaderno de bitácora.
+* Programador: Es el rol mas general, todos los miembros son programadores.
+* IDR: Ingeniero de requisitos, los miembros que tengan este rol se encargan de realizar mayoritariamente los requisitos.
+* IDD: Ingeniero de diseño, los miembros que tengan este rol se encargan de realizar mayoritariamente el diseño.
+* Tester: Los miembros que tengan este rol se encargarán de realizar mayoritariamente las pruebas.
+* Gestor de calendario: Los miembros que tengan este rol se encargarán de gestionar el calendario y la planificación.
+* Gestor de issues: Los miembros que tengan este rol se encargarán de gestionar todas las issues.
+* Gestor de milestones: Los miembros que tengan este rol se encargarán de gestionar todas las milestones.
+* Secretario: Los miembros que tengan este rol se encargarán de redactar el cuaderno de bitácora.
 
 ## INFORMACIÓN ADICIONAL
