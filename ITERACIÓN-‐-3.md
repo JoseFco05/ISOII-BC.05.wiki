@@ -67,8 +67,6 @@ Se ha implementado en el branch It3-Desarrollo la implementación de Maven de es
 
 `Miguel Gómez` `Alejandro Gutierrez`
 
-[ISS.3.5](https://github.com/JoseFco05/ISOII-BC.05/issues/20)
-
 Tras realizar la implementación de esta iteración, se ha proseguido con las pruebas de cada una de las clases implementadas con ayuda la herramienta de JUnit ya utilizada en las iteraciones anteriores, y haciendo uso de diversos casos de prueba con los que corrigiendo todos los fallos encontrados se ha obtenido una cobertura del 100%.
 
 Para ver las clases de prueba hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It3-Desarrollo/LAB/it3/src/test/java).
