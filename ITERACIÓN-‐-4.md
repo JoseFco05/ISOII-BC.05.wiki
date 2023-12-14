@@ -53,7 +53,7 @@ Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para s
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Jose Francisco Gómez-Calcerrada` `Jesús García-Peñuela`
 
-
+Se ha implementado en el branch It4-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta Iteración. Para ver el código de la implementación hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It4-Desarrollo/LAB/It4/src/main).
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Marcos Isabel` `Miguel Gómez`
