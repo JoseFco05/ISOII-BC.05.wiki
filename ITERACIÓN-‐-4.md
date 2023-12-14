@@ -57,3 +57,7 @@ Se ha implementado en el branch It4-Desarrollo la implementación de Maven de es
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Marcos Isabel` `Miguel Gómez`
+
+Una vez completada toda la implementación de esta iteración, se ha proseguido con las pruebas de cada una de las clases con ayuda de nuevo de la herramienta de JUnit ya utilizada en las iteraciones anteriores, y haciendo uso de diversos casos de prueba con los que corrigiendo todos los fallos encontrados se ha obtenido una cobertura del 100%.
+
+Para ver las clases de prueba hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It4-Desarrollo/LAB/it4/src/test/java).
