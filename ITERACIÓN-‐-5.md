@@ -7,7 +7,7 @@ CDU.6.Planificar la asistencia y el acceso a un evento (o varios). Facilita a lo
 
 CDU.3.Generar documento de asistencia con firma digital del docente. Aporta validez y autenticidad al registro de asistencia, generación de documentos formato PDF.
 
-## Requisitos ![Version](https://img.shields.io/badge/%20IT_04-green)
+## Requisitos ![Version](https://img.shields.io/badge/%20IT_05-red)
 `Marcos Isabel` `Alejandro Galán`
 
 Para la realización de la iteración 5 se desarrollarán dos casos de uso de manera simultánea, los cuales son CDU.4 y CDU.7. Estos se enfocan en la gestión y valoración de las encuestas de calidad sobre el evento y la posibilidad de valorar el evento por parte de los asistentes si se ha habilitado, respectivamente.
@@ -30,7 +30,7 @@ Para la realización de la iteración 5 se desarrollarán dos casos de uso de ma
 	Habilitación de Valoraciones: Los organizadores deben poder habilitar o deshabilitar la función de valoración para cada evento.
 	Almacenamiento de Valoraciones: Almacenar las valoraciones de forma segura y asociada al evento correspondiente.
 
-## Análisis ![Version](https://img.shields.io/badge/%20IT_04-green)
+## Análisis ![Version](https://img.shields.io/badge/%20IT_05-red)
 `Jesús García-Peñuela` `Alejandro Gutiérrez`
 
 En esta fase de análisis, identificaremos los distintos tipos de usuarios y clases que serán parte de los casos de uso 4 y 7. Estos son esenciales para la generación y envío de encuestas de calidad del evento (RF4) y para permitir la valoración del evento (RF7).
@@ -62,7 +62,7 @@ En el diagrama de clases asociado, se representarán las relaciones entre estas 
 
 
 
-# Diseño ![Version](https://img.shields.io/badge/%20IT_04-green)
+# Diseño ![Version](https://img.shields.io/badge/%20IT_05-red)
 `Marcos Isabel` `Alejandro Galán`
 
 El diagrama de clase representa las cinco clases creadas con sus atributos, métodos y relaciones para una buena implementación de los casos de uso requeridos anteriormente.
@@ -72,11 +72,11 @@ El diagrama de clase representa las cinco clases creadas con sus atributos, mét
 
 
 
-## Implementación ![Version](https://img.shields.io/badge/%20IT_04-green)
+## Implementación ![Version](https://img.shields.io/badge/%20IT_05-red)
 `Jose Francisco Gómez-Calcerrada` `Miguel Gómez`
 
 
-## Pruebas ![Version](https://img.shields.io/badge/%20IT_04-green)
+## Pruebas ![Version](https://img.shields.io/badge/%20IT_05-red)
 `Jesús García-Peñuela` `Alejandro Gutiérrez`
 
 
