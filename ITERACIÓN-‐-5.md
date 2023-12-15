@@ -40,7 +40,7 @@ En esta fase de análisis, identificaremos los distintos tipos de usuarios y cla
 	* Gestor_Encuestas (Clase de tipo control): Se encarga de la lógica detrás de la creación, distribución y análisis de las encuestas.
 	* IU_Encuestado (Clase de tipo interfaz): La interfaz a través de la cual los asistentes interactúan con las encuestas.
 	* Encuesta (Clase de tipo entidad): Representa la estructura de la encuesta, incluyendo preguntas y opciones de respuesta.
-	* Gestor_Valoraciones (Clase de tipo control): Administra la habilitación de la función de valoración y el 	almacenamiento de las mismas.
+	* Gestor_Valoraciones (Clase de tipo control): Administra la habilitación de la función de valoración y el almacenamiento de las mismas.
 	* IU_Valoración (Clase de tipo interfaz): La interfaz que permite a los asistentes valorar un evento.
 	* Valoración (Clase de tipo entidad): Representa la valoración que tiene un determinado evento.
 
