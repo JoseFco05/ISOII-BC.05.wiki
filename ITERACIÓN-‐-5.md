@@ -9,6 +9,7 @@ CDU.3.Generar documento de asistencia con firma digital del docente. Aporta vali
 
 ## Requisitos ![Version](https://img.shields.io/badge/%20IT_05-green)
 `Marcos Isabel` `Alejandro Galán`
+[ISS.5.1](https://github.com/JoseFco05/ISOII-BC.05/issues/27)
 
 Para la realización de la iteración 5 se desarrollarán dos casos de uso de manera simultánea, los cuales son CDU.4 y CDU.7. Estos se enfocan en la gestión y valoración de las encuestas de calidad sobre el evento y la posibilidad de valorar el evento por parte de los asistentes si se ha habilitado, respectivamente.
 
@@ -32,6 +33,7 @@ Para la realización de la iteración 5 se desarrollarán dos casos de uso de ma
 
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_05-green)
 `Jesús García-Peñuela` `Alejandro Gutiérrez`
+[ISS.5.2](https://github.com/JoseFco05/ISOII-BC.05/issues/28)
 
 En esta fase de análisis, identificaremos los distintos tipos de usuarios y clases que serán parte de los casos de uso 4 y 7. Estos son esenciales para la generación y envío de encuestas de calidad del evento (RF4) y para permitir la valoración del evento (RF7).
 
@@ -64,6 +66,7 @@ En el diagrama de clases asociado, se representarán las relaciones entre estas 
 
 # Diseño ![Version](https://img.shields.io/badge/%20IT_05-green)
 `Marcos Isabel` `Alejandro Galán`
+[ISS.5.3](https://github.com/JoseFco05/ISOII-BC.05/issues/29)
 
 El diagrama de clase representa las cinco clases creadas con sus atributos, métodos y relaciones para una buena implementación de los casos de uso requeridos anteriormente.
 
@@ -74,9 +77,9 @@ El diagrama de clase representa las cinco clases creadas con sus atributos, mét
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_05-green)
 `Jose Francisco Gómez-Calcerrada` `Miguel Gómez`
-
+[ISS.5.4](https://github.com/JoseFco05/ISOII-BC.05/issues/30)
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_05-green)
 `Jesús García-Peñuela` `Alejandro Gutiérrez`
-
+[ISS.5.5](https://github.com/JoseFco05/ISOII-BC.05/issues/31)
 
