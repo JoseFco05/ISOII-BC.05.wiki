@@ -1,4 +1,4 @@
-# ITERACIÓN 4 ![Version](https://img.shields.io/badge/%20VERSION_1.0-blue)
+# ITERACIÓN 5 ![Version](https://img.shields.io/badge/%20VERSION_1.0-blue)
 Para esta iteración se van a desarrollar dos casos de uso de manera simultanea, los cuales son CDU.5 y CDU.69.
 
 CDU.5.Gestionar información de los eventos y de los alumnos (hay 6 opciones). Aumenta la capacidad de administración y organización
