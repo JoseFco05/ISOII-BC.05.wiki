@@ -83,6 +83,8 @@ El diagrama de clase representa las cinco clases creadas con sus atributos, mét
 
 [ISS.5.4](https://github.com/JoseFco05/ISOII-BC.05/issues/30)
 
+Se ha implementado en el branch It5-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta Iteración. Para ver el código de la implementación hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It5-Desarrollo/LAB/It5/src/main).
+
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_05-green)
 `Jesús García-Peñuela` `Alejandro Gutiérrez`
 
