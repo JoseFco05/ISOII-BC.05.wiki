@@ -51,5 +51,7 @@ Grupo de ISO II que conforma el equipo BC05:
 * Requisito funcional: RF.x.
 * Personal / Recursos: P.x.
 * Issues: ISS.x
+* Milestones: MS.x.
+
 
 
