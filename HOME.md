@@ -4,7 +4,7 @@
 
 
 
-<img src="https://github.com/JoseFco05/ISOII-BC.05/assets/91744045/5278267c-b37d-45ed-b53e-766592043c7d" width="100" height="100">
+<img src="https://github.com/JoseFco05/ISOII-BC.05/assets/91744045/5278267c-b37d-45ed-b53e-766592043c7d" width="400" height="400">
 
 
 
