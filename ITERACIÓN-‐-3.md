@@ -66,3 +66,7 @@ Para ver el código de la implementación hacer click [aquí](https://github.com
 Tras realizar la implementación de esta iteración, se ha proseguido con las pruebas de cada una de las clases implementadas con ayuda la herramienta de JUnit ya utilizada en las iteraciones anteriores, y haciendo uso de diversos casos de prueba con los que corrigiendo todos los fallos encontrados se ha obtenido una cobertura del 100%.
 
 Para ver las clases de prueba hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It3-Desarrollo/LAB/it3/src/test/java).
+
+## Entrega de la iteración
+La iteración ha sido finalizada el día 11 de diciembre de 2023. En esta iteración se han presentado bastantes problemas de organización, principalmente por la falta de conocimiento de los miembros del proyecto del uso de herramientas como Maven y JUnit, por lo que se ha atrasado 2 semanas más de lo que debería. 
+Se cierra la milestone [MS.3.0](https://github.com/JoseFco05/ISOII-BC.05/milestone/4).
