@@ -59,3 +59,6 @@ Para ver el código de la implementación hacer click [aquí](https://github.com
 Tras realizar la implementación, se ha proseguido testeando cada una de las clases implementadas con la herramienta de JUnit en eclipse y con diversos casos de prueba con los que corrigiendo todos los fallos encontrados se ha obtenido una cobertura del 100%.
 
 Para ver las clases de prueba hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It2-Desarrollo/LAB/it2/test/src/java).
+
+## Entrega de la iteración
+La iteración ha sido finalizada el día 17 de noviembre de 2023 satisfactoriamente. Se cierra la milestone [MS.2.0](https://github.com/JoseFco05/ISOII-BC.05/milestone/3).
