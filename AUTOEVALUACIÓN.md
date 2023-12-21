@@ -1,5 +1,7 @@
 # Autoevaluación Individual
 
+[ISS.6.1](https://github.com/JoseFco05/ISOII-BC.05/issues/38)
+
 ## Alejandro Galán Moreno
 Saco varias cosas interesantes del laboratorio de la asignatura, ya que me ha descubierto y dado gran soltura en una potente herramienta como es GitHub. Las prácticas han tenido que ser constantes puesto que es un laboratorio que no es posible de hacer en una semana, para ello he visto desde mi perspectiva que el equipo entero ha colaborado desde el primer día para la distribución de tareas y buen hacer sobre estas.
 
