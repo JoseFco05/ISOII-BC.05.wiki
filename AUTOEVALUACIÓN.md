@@ -16,7 +16,7 @@ Como laboratorio y siendo sinceros, no es nada difícil en comparación con otra
 
 En cuanto al equipo, creo que nos hemos compenetrado muy bien. Ya nos conocemos, hemos trabajado varias veces juntos, y sabemos que funcionamos. Destacaría el hecho de que cada uno ha sido líder en un dominio del problema, cada persona ha sabido dirigir cuando tenía más manejo sobre una herramienta y también aprender, o mejor dicho, dejarse aconsejar por otra persona para sacar adelante una parte del proyecto. Con todo esto, creo que mi nota debería ser de `8`, no es muy pretenciosa puesto que nos ha faltado pulir diferentes aspectos pero si creo que refleja el trabajo real que hemos realizado.
 
-##Alejandro Gutiérrez Romero-Salazar
+## Alejandro Gutiérrez Romero-Salazar
 En este laboratorio, me he dado cuenta de todos los pasos en la realización de un proyecto son importantes. Desde mi punto de vista, pensaba que lo importante de los proyectos era ir al grano, programar y que todo funcionara correctamente. Sin embargo, durante el proyecto me fui dando cuenta que cada paso es importante para el resultado final. Aparte de eso, aprendí a utilizar una herramienta tan útil como GitHub, la cual, nunca antes había utilizado, o aprendí a utilizar Maven.
 
 El laboratorio en sí no es difícil, sino que necesitas de mucha compenetración en el equipo para un buen resultado. Me ha ayudado a mejor con lo relacionado a trabajar en equipo y a saber organizarme de mejor manera.
