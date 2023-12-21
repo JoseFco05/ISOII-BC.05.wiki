@@ -4,7 +4,8 @@
 
 
 
-![DALL·E 2023-12-21 12 06 49 - A logo for 'LearnSphere', symbolizing a multifunctional and educational focus  The logo should be modern and clean, incorporating elements of learning](https://github.com/JoseFco05/ISOII-BC.05/assets/91744045/5278267c-b37d-45ed-b53e-766592043c7d)
+<img src="https://github.com/JoseFco05/ISOII-BC.05/assets/91744045/5278267c-b37d-45ed-b53e-766592043c7d" width="100" height="100">
+
 
 
 
