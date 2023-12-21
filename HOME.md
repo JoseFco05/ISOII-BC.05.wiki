@@ -38,14 +38,6 @@ Grupo de ISO II que conforma el equipo BC05:
 
 
 
-## TECNOLOGÍAS A UTILIZAR
-* Java
-* Visual Paradigm
-* Maven
-* Eclipse IDE
-* Git
-* JUnit
-
 ## NOTACIÓN UTILIZADA 
 * Casos de uso: CDU.x.
 * Requisito funcional: RF.x.
