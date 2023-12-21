@@ -9,6 +9,12 @@
 
 
 
+## Descripción
+
+Somos unos alumnos de ingeniería del software II, y que, tras leer el enunciado del proyecto hemos decidido llamar a nuestro software **"LearnSphere"**, que implica una esfera o ámbito de aprendizaje, con un enfoque en la gestión integral de eventos y actividades educativas. Con LearnSphere se pretende dar solución a todo este entramado de eventos entre alumnos, organizadores y profesores. Además de facilitar otras herramientas como la valoración de los mismos o generar una encuesta de calidad.
+
+
+
 ## INTEGRANTES DEL GRUPO
 * Alejandro Gutierrez Romero-Salazar (Gestor de calendario e IDD)
 * Jesús García-Peñuela Molina-Prados (Tester)
