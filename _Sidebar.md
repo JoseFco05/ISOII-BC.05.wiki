@@ -35,6 +35,6 @@
 * [Reunión Nº8. 04-12-2023](https://github.com/JoseFco05/ISOII-BC.05/wiki/Reuni%C3%B3n-N%C2%BA8-%E2%80%90-04_12_2023-18:30)
 * [Reunión Nº9. 11-12-2023](https://github.com/JoseFco05/ISOII-BC.05/wiki/Reuni%C3%B3n-N%C2%BA9-%E2%80%90-11_12_2023-18:30)
 * [Reunión Nº10. 18-12-2023](https://github.com/JoseFco05/ISOII-BC.05/wiki/Reuni%C3%B3n%E2%80%8E-N%C2%BA10-%E2%80%90-18_12_2023-18:30)
-* [Reunión Nº11. 21-12-2023](https://github.com/JoseFco05/ISOII-BC.05/wiki/Reuni%C3%B3n%E2%80%8E-N%C2%BA11-%E2%80%90-21_12_2023-09:00)
+* [Reunión Nº11. 22-12-2023](https://github.com/JoseFco05/ISOII-BC.05/wiki/Reunión%E2%80%8E-Nº11-‐-22_12_2023-16:00)
 
 
