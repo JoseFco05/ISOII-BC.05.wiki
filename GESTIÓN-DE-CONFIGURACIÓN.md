@@ -8,7 +8,7 @@ En definitiva, este apartado trata de proporcionar una comprensión detallada de
 
 ## GESTIÓN DE CAMBIOS
 
-En el caso de que tengamos que realizar algún tipo de cambio, se creará un nuevo apartado con el siguiente formato: "<NombreApartado> X.Y", indicando a la vez la razón del cambio que vamos a realizar. 
+En el caso de que tengamos que realizar algún tipo de cambio, se creará un nuevo apartado con el siguiente formato: "< NombreApartado > X.Y", indicando a la vez la razón del cambio que vamos a realizar. 
 
 ## HERRAMIENTAS 
 
