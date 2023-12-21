@@ -109,3 +109,9 @@ En esta segunda versión de la planificación, podemos ver el caso Problemas de 
 ![Diciembre 2 0](https://github.com/JoseFco05/ISOII-BC.05/assets/102666434/1461025b-f027-40cc-96c5-64835053297c)
 
 También, en esta nueva planificación se puede ver que por cada iteración vamos a realizar distintos casos de uso. Por ejemplo, en la iteración 3 se llevaran a cabo los casos de uso 2, 3 y 6, en la iteración 4 los casos de uso 5 y 9, y por último, en la iteración 5 se realizarán los casos de uso 4 y 7.
+
+## Versión 3.0
+Se ha hecho una tercera versión de la planificación en la que se ha ampliado unos días la fecha del release y entrega del proyecto debido a que nuestro cliente nos ha pedido realizar varios casos de prueba detallados. Además se han detallado de manera correcta los días en los que se han finalizado las iteraciones 4 y 5 teniendo en cuenta varios días festivos que no habíamos tenido en consideración en las anteriores planificaciones.
+
+![Noviembre 3 0](https://github.com/JoseFco05/ISOII-BC.05/assets/91663380/ca904d38-8a28-4236-adfa-53a3b0b31735)
+![Diciembre 3 0](https://github.com/JoseFco05/ISOII-BC.05/assets/91663380/25c62ec7-eb16-40b7-8273-a962e1fbee66)
