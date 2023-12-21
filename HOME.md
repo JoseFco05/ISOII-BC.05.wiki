@@ -38,7 +38,7 @@ Grupo de ISO II que conforma el equipo BC05:
 
 
 
-## Notación utilizada.
+## Notación utilizada
 
 * Casos de uso: CDU.x.
 * Requisito funcional: RF.x.
