@@ -30,7 +30,7 @@ La estructura del proyecto será la siguiente:
 La gestión del versionado será la siguiente:
 
 - La numeración de las versiones será la siguiente: <V.minor.patch>
-* *Minor: la versión dependerá de la iteración en la que se encuentre.
+* Minor: la versión dependerá de la iteración en la que se encuentre.
 * Patch: dependerá de la versión de esa iteración, que irá aumentando a la vez que vamos modificando o añadiendo cosas nuevas.
 
 - La distintas iteraciones se irán creando por separado, y una vez realizada se añadiran al programa principal.
