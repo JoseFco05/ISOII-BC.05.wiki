@@ -2,9 +2,7 @@
 En esta segunda iteración se va a desarrollar el CDU.2. Registrar la asistencia de un miembro de la comunidad a un evento.
 
 ## Requisitos ![Version](https://img.shields.io/badge/%20IT_02-green)
-
 `Marcos Isabel` `Alejandro Gutierrez`
-
 [ISS.2.1](https://github.com/JoseFco05/ISOII-BC.05/issues/11)
 
 Para la realización de la iteración 2, hemos capturado los siguientes requisitos:
@@ -17,9 +15,7 @@ Para la realización de la iteración 2, hemos capturado los siguientes requisit
 6. Modificación de asignaciones.
 
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_02-green)
-
 `Marcos Isabel` `Alejandro Gutierrez`
-
 [ISS.2.2](https://github.com/JoseFco05/ISOII-BC.05/issues/12)
 
 Para la fase de análisis de este caso de uso, hemos contemplado las siguientes clases y usuarios:
@@ -40,9 +36,7 @@ Diagrama de análisis:
 
 
 ## Diseño ![Version](https://img.shields.io/badge/%20IT_02-green)
-
 `Alejandro Galán` `Jesús García-Peñuela`
-
 [ISS.2.3](https://github.com/JoseFco05/ISOII-BC.05/issues/13)
 
 Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para su representación. Atributos, métodos y relaciones también definidos.
@@ -51,9 +45,7 @@ Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para s
 
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_02-green)
-
 `Alejandro Galán` `Jesús García-Peñuela`
-
 [ISS.2.4](https://github.com/JoseFco05/ISOII-BC.05/issues/14)
 
 Se ha implementado en el branch It2-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta iteración.
@@ -61,9 +53,7 @@ Se ha implementado en el branch It2-Desarrollo la implementación de Maven de es
 Para ver el código de la implementación hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It2-Desarrollo/LAB/It2/src/main).
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_02-green)
-
 `José Francisco Gómez-Calcerrada` `Miguel Gómez`
-
 [ISS.2.5](https://github.com/JoseFco05/ISOII-BC.05/issues/15)
 
 Tras realizar la implementación, se ha proseguido testeando cada una de las clases implementadas con la herramienta de JUnit en eclipse y con diversos casos de prueba con los que corrigiendo todos los fallos encontrados se ha obtenido una cobertura del 100%.
