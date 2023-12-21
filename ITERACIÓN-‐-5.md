@@ -89,3 +89,6 @@ Una vez completada toda la implementación de esta iteración, se ha proseguido 
 
 Para ver las clases de prueba hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It5-Desarrollo/LAB/it5/src/test/java).
 
+## Entrega de la iteración
+La iteración ha sido finalizada el día 18 de diciembre de 2023 satisfactoriamente. Esta iteración ha sido terminada más tarde de lo debido por los problemas originados en la iteración 3.
+Se cierra la milestone [MS.5.0](https://github.com/JoseFco05/ISOII-BC.05/milestone/6).
