@@ -8,9 +8,8 @@ CDU.6.Planificar la asistencia y el acceso a un evento (o varios). Facilita a lo
 CDU.3.Generar documento de asistencia con firma digital del docente. Aporta validez y autenticidad al registro de asistencia, generación de documentos formato PDF.
 
 ## Requisitos ![Version](https://img.shields.io/badge/%20IT_03-green)
-[ISS.3.1](https://github.com/JoseFco05/ISOII-BC.05/issues/16)
-
 `Alejandro Galán` `Jesús García-Peñuela`
+[ISS.3.1](https://github.com/JoseFco05/ISOII-BC.05/issues/16)
 
 Para la realización de de la iteración 3 hemos sometido a estos casos de uso a un proceso de captura de requisitos, obteniendo los siguientes requisitos:
 
@@ -30,9 +29,8 @@ Para la realización de de la iteración 3 hemos sometido a estos casos de uso a
 
 
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_03-green)
-[ISS.3.2](https://github.com/JoseFco05/ISOII-BC.05/issues/17)
-
 `Marcos Isabel` `Alejandro Gutierrez`
+[ISS.3.2](https://github.com/JoseFco05/ISOII-BC.05/issues/17)
 
 Ahora vamos a identificar los diferentes tipos de usuarios que van a tomar parte en estos casos de uso y sus clases:
 
@@ -47,26 +45,23 @@ La clase de IU_Alumno sería la clase que trataría el apartado de la interfaz d
 ![Analisis IT3](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/139ec75d-dd76-4dad-808d-c6cd3dcc0a54)
 
 # Diseño ![Version](https://img.shields.io/badge/%20IT_03-green)
-[ISS.3.3](https://github.com/JoseFco05/ISOII-BC.05/issues/18)
-
 `Alejandro Galán` `Miguel Gómez`
+[ISS.3.3](https://github.com/JoseFco05/ISOII-BC.05/issues/18)
 
 El diagrama de clase representa las cinco clases creadas con sus atributos, métodos y relaciones para una buena implementación de los casos de uso requeridos anteriormente.
 
 ![Diseño IT3](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/5c1e2d60-dc2c-4fe5-9f8f-88e9320d2fb1)
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_03-green)
-[ISS.3.4](https://github.com/JoseFco05/ISOII-BC.05/issues/19)
-
 `Jose Francisco Gómez-Calcerrada` `Jesús García-Peñuela`
+[ISS.3.4](https://github.com/JoseFco05/ISOII-BC.05/issues/19)
 
 Se ha implementado en el branch It3-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta Iteración.
 Para ver el código de la implementación hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It3-Desarrollo/LAB/It3/src/main).
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_03-green)
-[ISS.3.5](https://github.com/JoseFco05/ISOII-BC.05/issues/20)
-
 `Miguel Gómez` `Alejandro Gutierrez`
+[ISS.3.5](https://github.com/JoseFco05/ISOII-BC.05/issues/20)
 
 Tras realizar la implementación de esta iteración, se ha proseguido con las pruebas de cada una de las clases implementadas con ayuda la herramienta de JUnit ya utilizada en las iteraciones anteriores, y haciendo uso de diversos casos de prueba con los que corrigiendo todos los fallos encontrados se ha obtenido una cobertura del 100%.
 
