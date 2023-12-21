@@ -7,6 +7,7 @@ CDU.9.Poder generar informes (de actividad organizativa, de actividad asistencia
 
 ## Requisitos ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Alejandro Galán` `Alejandro Gutierrez`
+[ISS.4.1](https://github.com/JoseFco05/ISOII-BC.05/issues/21)
 
 Para la realización de de la iteración 4 hemos sometido a estos casos de uso a un proceso de captura de requisitos, obteniendo los siguientes requisitos:
 
@@ -26,6 +27,7 @@ Para la realización de de la iteración 4 hemos sometido a estos casos de uso a
 
 ## Análisis ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Jose Francisco Gómez-Calcerrada` `Jesús García-Peñuela`
+[ISS.4.2](https://github.com/JoseFco05/ISOII-BC.05/issues/22)
 
 Ahora vamos a identificar los diferentes tipos de usuarios que van a tomar parte en estos casos de uso y sus clases:
 
@@ -42,6 +44,7 @@ La clase de IU_Alumno sería la clase que trataría el apartado de la interfaz d
 
 # Diseño ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Marcos Isabel` `Miguel Gómez`
+[ISS.4.3](https://github.com/JoseFco05/ISOII-BC.05/issues/23)
 
 Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para su representación. Atributos, métodos y relaciones también definidos.
 
@@ -52,11 +55,13 @@ Creamos un diagrama de clase, apoyándonos en el programa Visual Paradigm para s
 
 ## Implementación ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Jose Francisco Gómez-Calcerrada` `Jesús García-Peñuela`
+[ISS.4.4](https://github.com/JoseFco05/ISOII-BC.05/issues/24)
 
 Se ha implementado en el branch It4-Desarrollo la implementación de Maven de esta iteración con las clases de Java que se han mencionado en esta Iteración. Para ver el código de la implementación hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It4-Desarrollo/LAB/It4/src/main).
 
 ## Pruebas ![Version](https://img.shields.io/badge/%20IT_04-green)
 `Marcos Isabel` `Miguel Gómez`
+[ISS.4.5](https://github.com/JoseFco05/ISOII-BC.05/issues/25)
 
 Una vez completada toda la implementación de esta iteración, se ha proseguido con las pruebas de cada una de las clases con ayuda de nuevo de la herramienta de JUnit ya utilizada en las iteraciones anteriores, y haciendo uso de diversos casos de prueba con los que corrigiendo todos los fallos encontrados se ha obtenido una cobertura del 100%.
 
