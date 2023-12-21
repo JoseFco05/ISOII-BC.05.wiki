@@ -14,10 +14,10 @@ En el caso de que tengamos que realizar algún tipo de cambio, se creará un nue
 
 Las herramientas utilizadas para la realización del trabajo son las siguientes:
 
-- GIT, para la gestión de versiones utilizamos la versión '2.38.1.windows.1'.
-- Maven, para la gestión de las dependencias y los versionados en la versión 'apache-maven-3.9.6'.
-- Java, para la realización de la implementación y pruebas de cada una de las iteraciones en la versión '2023-03'.
-- Visual Paradigm, para la realización de diseño y análisis del proyecto en la versión '17.0'.
+- GIT, para la gestión de versiones utilizamos la versión `2.38.1.windows.1`.
+- Maven, para la gestión de las dependencias y los versionados en la versión `apache-maven-3.9.6`.
+- Java, para la realización de la implementación y pruebas de cada una de las iteraciones en la versión `2023-03`.
+- Visual Paradigm, para la realización de diseño y análisis del proyecto en la versión `17.0`.
 
 ## BRANCHING & VERSIONING
 
