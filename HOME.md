@@ -11,8 +11,18 @@
 
 ## Descripción
 
-Somos unos alumnos de ingeniería del software II, y que, tras leer el enunciado del proyecto hemos decidido llamar a nuestro software **"LearnSphere"**, que implica una esfera o ámbito de aprendizaje, con un enfoque en la gestión integral de eventos y actividades educativas. Con LearnSphere se pretende dar solución a todo este entramado de eventos entre alumnos, organizadores y profesores. Además de facilitar otras herramientas como la valoración de los mismos o generar una encuesta de calidad.
+Somos unos alumnos de ingeniería del software II, y que, tras leer el enunciado del proyecto hemos decidido llamar a nuestro software **"LearnSphere"**, que implica una esfera o ámbito de aprendizaje, con un enfoque en la gestión integral de eventos y actividades educativas. Con LearnSphere se pretende dar solución a todo este entramado de eventos entre alumnos, organizadores y profesores. Además de facilitar otras herramientas como la valoración de los mismos o generar encuestas de calidad.
 
+
+## Sobre nosotros
+
+Grupo de ISO II que conforma el equipo BC05:
+* Alejandro Gutierrez Romero-Salazar (alejandro.gutierrez2@alu.uclm.es), gestor de calendario e IDD.
+* Jesús García-Peñuela Molina-Prados (jesus.garcia62@alu.uclm.es), tester.
+* Jose Francisco Gómez-Calcerrada Álvarez (josefco.gomez1@alu.uclm.es), coordinador e IDR.
+* Marcos Isabel Lumbreras (marcos.isabel@alu.uclm.es), secretario e IDD.
+* Alejandro Galán Moreno (alejandro.galan@alu.uclm.es), gestor de issues y tester.
+* Miguel Gómez Gómez-Lobo (miguel.gomez20@alu.uclm.es), gestor de milestones e IDR.
 
 
 ## INTEGRANTES DEL GRUPO
