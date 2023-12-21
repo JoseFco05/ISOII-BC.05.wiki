@@ -25,13 +25,18 @@ Grupo de ISO II que conforma el equipo BC05:
 * Miguel Gómez Gómez-Lobo (miguel.gomez20@alu.uclm.es), gestor de milestones e IDR.
 
 
-## INTEGRANTES DEL GRUPO
-* Alejandro Gutierrez Romero-Salazar (Gestor de calendario e IDD)
-* Jesús García-Peñuela Molina-Prados (Tester)
-* Jose Francisco Gómez-Calcerrada Álvarez (Coordinador e IDR)
-* Marcos Isabel Lumbreras (Secretario e IDD)
-* Alejandro Galán Moreno (Gestor de issues y tester)
-* Miguel Gómez Gómez-Lobo (Gestor de milestones e IDR)
+## Roles del equipo
+* Programador: Es el rol mas general, todos los miembros son programadores.
+* IDR: Ingeniero de requisitos, los miembros que tengan este rol se encargan de realizar mayoritariamente los requisitos.
+* IDD: Ingeniero de diseño, los miembros que tengan este rol se encargan de realizar mayoritariamente el diseño.
+* Tester: Los miembros que tengan este rol se encargarán de realizar mayoritariamente las pruebas.
+* Gestor de calendario: Los miembros que tengan este rol se encargarán de gestionar el calendario y la planificación.
+* Gestor de issues: Los miembros que tengan este rol se encargarán de gestionar todas las issues.
+* Gestor de milestones: Los miembros que tengan este rol se encargarán de gestionar todas las milestones.
+* Secretario: Los miembros que tengan este rol se encargarán de redactar el cuaderno de bitácora.
+
+
+
 
 ## TECNOLOGÍAS A UTILIZAR
 * Java
@@ -47,14 +52,4 @@ Grupo de ISO II que conforma el equipo BC05:
 * Personal / Recursos: P.x.
 * Issues: ISS.x
 
-## ROLES
-* Programador: Es el rol mas general, todos los miembros son programadores.
-* IDR: Ingeniero de requisitos, los miembros que tengan este rol se encargan de realizar mayoritariamente los requisitos.
-* IDD: Ingeniero de diseño, los miembros que tengan este rol se encargan de realizar mayoritariamente el diseño.
-* Tester: Los miembros que tengan este rol se encargarán de realizar mayoritariamente las pruebas.
-* Gestor de calendario: Los miembros que tengan este rol se encargarán de gestionar el calendario y la planificación.
-* Gestor de issues: Los miembros que tengan este rol se encargarán de gestionar todas las issues.
-* Gestor de milestones: Los miembros que tengan este rol se encargarán de gestionar todas las milestones.
-* Secretario: Los miembros que tengan este rol se encargarán de redactar el cuaderno de bitácora.
 
-## INFORMACIÓN ADICIONAL
