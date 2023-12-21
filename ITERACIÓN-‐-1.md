@@ -52,3 +52,6 @@ Durante la fase de pruebas en nuestro entorno de programación (java) con ayuda 
 Para ello se han creado diversas clases de apoyo con la que realizamos los test correspondientes para cada método, aplicando diversos casos de prueba, con los que finalmente hemos obtenido un 100% de cobertura. Este método lo realizaremos, además de en esta iteración, en el resto de ellas.
 
 Para poder acceder al código del testeo hacer click [aquí](https://github.com/JoseFco05/ISOII-BC.05/tree/It1-Desarrollo/LAB/test/src/java).
+
+## Entrega de la iteración
+La iteración ha sido finalizada el día 13 de noviembre de 2023 satisfactoriamente. Se cierra la milestone [MS.1.0](https://github.com/JoseFco05/ISOII-BC.05/milestone/2).
