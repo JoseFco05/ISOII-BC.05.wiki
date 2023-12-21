@@ -16,7 +16,7 @@
 * [Gestión de calidad](https://github.com/JoseFco05/ISOII-BC.05/wiki/GESTI%C3%93N-DE-CALIDAD)
 * [Gestión de configuración](https://github.com/JoseFco05/ISOII-BC.05/wiki/GESTI%C3%93N-DE-CONFIGURACI%C3%93N)
 
-** Autoevaluación **
+**Autoevaluación**
 
 * [Autoevaluación](https://github.com/JoseFco05/ISOII-BC.05/wiki/AUTOEVALUACI%C3%93N)
 
