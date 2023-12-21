@@ -2,7 +2,8 @@
 
 # LearnSphere
 
-![Añadir un título](https://github.com/JoseFco05/ISOII-BC.05/assets/91744045/280fe55a-8cb3-4e90-9493-5cd66af1a501)
+![Añadir_un_título-removebg-preview](https://github.com/JoseFco05/ISOII-BC.05/assets/91744045/1e762011-a97e-44ea-adef-0ba3c2caef0e)
+
 
 
 ## INTEGRANTES DEL GRUPO
