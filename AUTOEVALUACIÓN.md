@@ -22,3 +22,12 @@ En este laboratorio, me he dado cuenta de todos los pasos en la realización de 
 El laboratorio en sí no es difícil, sino que necesitas de mucha compenetración en el equipo para un buen resultado. Me ha ayudado a mejor con lo relacionado a trabajar en equipo y a saber organizarme de mejor manera.
 
 Finalmente, como equipo creo que hemos afrontado de una buena manera el trabajo. Todo se hablaba antes de realizarlo, comparábamos nuestros distintos puntos de vista, nadie era más que nadie,... En general un buen ambiente de trabajo. Con respecto a lo individual, he intentado implicarme de la mejor manera, aunque por mi carácter tengo que reconocer que a veces pienso que siempre tengo razón, aunque no sea así. Me llevo que he aprendido diversas herramientas a la hora de trabajar en equipo para el futuro. En cuenta a una nota numérica, creo que sería de `7.5`, y saber que puedo mejorar muchas cosas a la hora de trabajar.
+
+## Jesús García-Peñuela Molina Prados
+Con respecto a mi punto de vista y mi opinión he sentido que ha habido bastante carga de trabajo y nos ha llevado mucho tiempo la realización del mismo, aunque quitando eso, me ha gustado bastante realizarlo. Al mismo tiempo me siento muy conforme con el trabajo realizado, ya que ha merecido la pena aprender como llevar un proyecto y todo lo que conlleva sin haber hecho nada parecido antes.
+
+El proyecto realizado durante el laboratorio no es muy dificil en sí, si atiendes a las clases y lo llevas al día no es muy complicado. Lo único dificil es la carga de trabajo y el tiempo que lleva realizarlo, pero planeándolo bien desde un inicio no debería de haber muchas complicaciones. Además que los profesores te ayudan bastante si les preguntas y todo se hace bastante llevadero.
+
+Con respecto a mí y a mis compañeros, he de decir que no soy de los que más han trabajado en el proyecto y gracias a mis compañeros hemos conseguido sacar muchas cosas y llegar bien a la entrega, aunque sí es verdad que me he esforzado bastante y he aprendido muchas cosas y todos hemos ido llevando el proyecto al día, compenetrándonos y avanzando juntos, generando así un muy buen ambiente de trabajo. 
+
+En conclusión, creo que este trabajo es una buena forma de mostrarnos cómo se organizan los equipos de proyectos y aprender de ello. Una vez hecho el trabajo y viendo como hemos avanzado y realizado el mismo, considero que mi nota numérica debería de ser de '7.5' ya que se podrían mejorar muchos aspectos en cuanto a mi trabajo y al trabajo general.
