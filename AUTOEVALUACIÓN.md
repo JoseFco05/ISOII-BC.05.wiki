@@ -1,3 +1,8 @@
+# Autoevaluación global (Justificación)
+
+Tras una conversación con todo los participantes del grupo se ha llegado a la conclusión que la nota que deberíamos obtener es de un `8.5`.
+Hemos sido un grupo que ha llevado relativamente las cosas al día y no sólo eso, preguntábamos siempre dudas a Fernando para mejorar en nuestro proyecto, y nos hemos involucrado creemos que bastante en todo esto. Por eso y por la calidad del proyecto, por su estructuración y por la claridad de todo el github creemos que merecemos esa nota.
+
 # Autoevaluación Individual
 
 [ISS.6.1](https://github.com/JoseFco05/ISOII-BC.05/issues/38)
@@ -46,3 +51,10 @@ Creo que la carga de trabajo que nos ofrecía este laboratorio era un reto, no p
 También me gustaría destacar la labor de los profesores, tanto de teoría como de laboratorio, siendo en nuestro caso Fernando Gualo el profesor de prácticas, el cual nos ha ayudado un montón en la realización de la misma.
 
 Para terminar, me gustaría puntuar mi desempeño en la práctica. Creo que he sido una parte que ha estado bastante activa desde el principio, y me he intentado involucrar en todos los apartados que he podido para ayudar al resto, aprender yo, y también, en los casos que era necesario, apretar un poco a los compañeros para tratar de sacar su máximo rendimiento. Es por todos estos motivos por lo que pienso que me puedo llegar a merecer un 8.
+
+# Autoevaluación de la asignatura
+La asignatura nos ha parecido bastante interesante, sobre todo nos ha gustado la estructuración que tiene, ya que prácticamente van de la mano teoría y prácticas, lo que facilita al alumno el adquirir las diferentes competencias de la asignatura y poder entender todo prácticamente al día, o reforzando mínimamente con trabajo en casa. Un aspecto a cambiar en nuestra opinión, sería explicar quizás algún concepto que se entiende por dado por haber sido explicado en ISO I.
+
+# Consejos para futuros alumnos
+Nuestro principal consejo es que llevéis este proyecto al día, porque a la mínima que os descuidéis vais a tener que trabajar mucho para volver a estar en el ritmo natural. Otro consejo es que preguntéis cualquier cosa de vuestro proyecto que no entendáis muy bien al profesor de prácticas o teoría que tengáis, y por último, intentar ver la utilidad que tiene todo esto porque es mucha.
+
