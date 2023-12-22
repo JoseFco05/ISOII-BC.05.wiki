@@ -1,4 +1,9 @@
 [ISS.8.1](https://github.com/JoseFco05/ISOII-BC.05/issues/33)
+## INTRODUCCIÓN
+En este apartado vamos a tratar de describir cuales son para nosotros las principales funcionalidades de calidad que debe de tener una aplicación como la nuestra. Centrándonos en tres características: `Usabilidad`, `Seguridad` y `Compatibilidad`
+
+![Blog-6](https://github.com/JoseFco05/ISOII-BC.05/assets/91559645/f1a8b904-8473-4cd9-ae8d-ed15cf7eeb91)
+
 ## USABILIDAD
 La aplicación que proponemos diseñar tiene que cumplir esta característica con creces, puesto que está orientada a gente de varios ámbitos y con distintos niveles de habilidades tecnológicas, los cuales pueden o no tener experiencia previa con sistemas similares.
 
